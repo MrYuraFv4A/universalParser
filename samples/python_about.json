@@ -1,0 +1,337 @@
+{
+  "schema_version": "1.0",
+  "report_id": "rp_20261205_c2043c09",
+  "url": "https://www.python.org/about/",
+  "fetched_at": "2026-12-05T19:43:10.200227Z",
+  "fetch": {
+    "requested_url": "https://www.python.org/about/",
+    "final_url": "https://www.python.org/about/",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "size_bytes": 41303,
+    "elapsed_ms": 50,
+    "renderer": "http"
+  },
+  "classification": {
+    "section": "О компании",
+    "type": "about",
+    "confidence": 0.45,
+    "evidence": [
+      {
+        "page_type": "about",
+        "signal": "url:/about/?$",
+        "weight": 0.45,
+        "detail": "URL matches /about/?$"
+      },
+      {
+        "page_type": "article",
+        "signal": "dom:article",
+        "weight": 0.45,
+        "detail": "article markup or long article body"
+      },
+      {
+        "page_type": "contacts",
+        "signal": "dom:contacts",
+        "weight": 0.35,
+        "detail": "contact words with phone/email"
+      }
+    ]
+  },
+  "meta": {
+    "title": "About Python™ | Python.org",
+    "description": "The official home of the Python Programming Language",
+    "canonical": null,
+    "lang": "en",
+    "site_name": "Python.org",
+    "h1": "Python is powerful... and fast; plays well with others; runs everywhere; is friendly & easy to learn; is Open.",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Python.org",
+      "og:title": "Welcome to Python.org",
+      "og:description": "The official home of the Python Programming Language",
+      "og:image": "https://www.python.org/static/opengraph-icon-200x200.png",
+      "og:image:secure_url": "https://www.python.org/static/opengraph-icon-200x200.png",
+      "og:url": "https://www.python.org/about/"
+    },
+    "jsonld_types": [
+      "WebSite"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "b-001",
+      "order": 1,
+      "kind": "heading",
+      "text": "Python is powerful... and fast; plays well with others; runs everywhere; is friendly & easy to learn; is Open.",
+      "group": "Основное",
+      "heading_level": 1,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "metadata",
+        "selector": "h1",
+        "xpath": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "b-002",
+      "order": 2,
+      "kind": "heading",
+      "text": "Getting Started",
+      "group": "Основное",
+      "heading_level": 2,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "div#content > div.container > section.main-content > div.row > div.medium-widget.success-story-category > h2.widget-title",
+        "xpath": "/body/div/div[2]/div/section/div[1]/div[1]/h2"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-003",
+      "order": 3,
+      "kind": "paragraph",
+      "text": "Python can be easy to pick up whether you're a first time programmer or you're experienced with other languages. The following pages are a useful first step to get on your way writing programs with Python!",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "div#content > div.container > section.main-content > div.row > div.medium-widget.success-story-category > p",
+        "xpath": "/body/div/div[2]/div/section/div[1]/div[1]/p"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-004",
+      "order": 4,
+      "kind": "heading",
+      "text": "Friendly & Easy to Learn",
+      "group": "Основное",
+      "heading_level": 2,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "div#content > div.container > section.main-content > div.row > div.medium-widget.success-story-category > h2.widget-title",
+        "xpath": "/body/div/div[2]/div/section/div[1]/div[2]/h2"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-005",
+      "order": 5,
+      "kind": "paragraph",
+      "text": "The community hosts conferences and meetups, collaborates on code, and much more. Python's documentation will help you along the way, and the mailing lists will keep you in touch.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "div#content > div.container > section.main-content > div.row > div.medium-widget.success-story-category > p",
+        "xpath": "/body/div/div[2]/div/section/div[1]/div[2]/p"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-006",
+      "order": 6,
+      "kind": "heading",
+      "text": "Applications",
+      "group": "Основное",
+      "heading_level": 2,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "div#content > div.container > section.main-content > div.row > div.medium-widget.success-story-category > h2.widget-title",
+        "xpath": "/body/div/div[2]/div/section/div[2]/div[1]/h2"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-007",
+      "order": 7,
+      "kind": "paragraph",
+      "text": "The Python Package Index (PyPI) hosts thousands of third-party modules for Python. Both Python's standard library and the community-contributed modules allow for endless possibilities.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "div#content > div.container > section.main-content > div.row > div.medium-widget.success-story-category > p",
+        "xpath": "/body/div/div[2]/div/section/div[2]/div[1]/p"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-008",
+      "order": 8,
+      "kind": "heading",
+      "text": "Open-source",
+      "group": "Основное",
+      "heading_level": 2,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "div#content > div.container > section.main-content > div.row > div.medium-widget.success-story-category > h2.widget-title",
+        "xpath": "/body/div/div[2]/div/section/div[2]/div[2]/h2"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-009",
+      "order": 9,
+      "kind": "paragraph",
+      "text": "Python is developed under an OSI-approved open source license, making it freely usable and distributable, even for commercial use. Python's license is administered by the Python Software Foundation.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "div#content > div.container > section.main-content > div.row > div.medium-widget.success-story-category > p",
+        "xpath": "/body/div/div[2]/div/section/div[2]/div[2]/p"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-010",
+      "order": 10,
+      "kind": "heading",
+      "text": ">>> Python Software Foundation",
+      "group": "Основное",
+      "heading_level": 2,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "div#content > div.container > section.main-content > div.psf-widget > h2.widget-title",
+        "xpath": "/body/div/div[2]/div/section/div[4]/h2"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-011",
+      "order": 11,
+      "kind": "paragraph",
+      "text": "The mission of the Python Software Foundation is to promote, protect, and advance the Python programming language, and to support and facilitate the growth of a diverse and international community of Python programmers. Learn more",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "div#content > div.container > section.main-content > div.psf-widget > p",
+        "xpath": "/body/div/div[2]/div/section/div[4]/p[1]"
+      },
+      "confidence": 0.9
+    }
+  ],
+  "prices": [],
+  "contacts": [],
+  "structured_data": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "url": "https://www.python.org/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.python.org/search/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ],
+  "stats": {
+    "nodes_total": 562,
+    "boilerplate_removed": 46,
+    "blocks_extracted": 10,
+    "blocks_deduped": 0,
+    "blocks_final": 11
+  },
+  "warnings": []
+}

@@ -1,0 +1,315 @@
+{
+  "schema_version": "1.0",
+  "report_id": "rp_20261205_baa1d26e",
+  "url": "https://blog.example.com/blog/universal-parser",
+  "fetched_at": "2026-12-05T19:43:03.433984Z",
+  "fetch": {
+    "requested_url": "https://blog.example.com/blog/universal-parser",
+    "final_url": "https://blog.example.com/blog/universal-parser",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "size_bytes": 2699,
+    "elapsed_ms": 0,
+    "renderer": "cache"
+  },
+  "classification": {
+    "section": "Статья / новость",
+    "type": "article",
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "page_type": "article",
+        "signal": "jsonld:article",
+        "weight": 0.85,
+        "detail": "JSON-LD contains article"
+      },
+      {
+        "page_type": "article",
+        "signal": "og:type=article",
+        "weight": 0.5,
+        "detail": "OpenGraph page type"
+      },
+      {
+        "page_type": "article",
+        "signal": "url:/blog/",
+        "weight": 0.45,
+        "detail": "URL matches /blog/"
+      },
+      {
+        "page_type": "article",
+        "signal": "dom:article",
+        "weight": 0.45,
+        "detail": "article markup or long article body"
+      }
+    ]
+  },
+  "meta": {
+    "title": "Как работает универсальный парсер — Example Blog",
+    "description": null,
+    "canonical": null,
+    "lang": "ru",
+    "site_name": "blog.example.com",
+    "h1": "Как работает универсальный парсер",
+    "og": {
+      "og:type": "article"
+    },
+    "jsonld_types": [
+      "Article"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "b-001",
+      "order": 1,
+      "kind": "heading",
+      "text": "Как работает универсальный парсер",
+      "group": "Основное",
+      "heading_level": 1,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > article > h1",
+        "xpath": "/main/article/h1"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-002",
+      "order": 2,
+      "kind": "paragraph",
+      "text": "Иван Петров · 1 декабря 2026",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > article > p.meta",
+        "xpath": "/main/article/p[1]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-003",
+      "order": 3,
+      "kind": "paragraph",
+      "text": "Универсальный парсер не полагается на селекторы конкретного сайта. Вместо этого он строит дерево блоков и оценивает каждый узел по набору признаков.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > article > p",
+        "xpath": "/main/article/p[2]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-004",
+      "order": 4,
+      "kind": "heading",
+      "text": "Очистка HTML",
+      "group": "Основное",
+      "heading_level": 2,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > article > h2",
+        "xpath": "/main/article/h2[1]"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-005",
+      "order": 5,
+      "kind": "paragraph",
+      "text": "Сначала удаляются скрипты, стили и скрытые элементы. Затем алгоритм ищет основной контент и отбрасывает навигацию, меню, футер и рекламные баннеры.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > article > p",
+        "xpath": "/main/article/p[3]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-006",
+      "order": 6,
+      "kind": "paragraph",
+      "text": "Плотность ссылок и словари классов помогают отличить меню от статьи, а наличие цены или микроразметки защищает карточки товаров от ошибочного удаления.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > article > p",
+        "xpath": "/main/article/p[4]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-007",
+      "order": 7,
+      "kind": "heading",
+      "text": "Извлечение данных",
+      "group": "Основное",
+      "heading_level": 2,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > article > h2",
+        "xpath": "/main/article/h2[2]"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-008",
+      "order": 8,
+      "kind": "paragraph",
+      "text": "Заголовки, абзацы, списки и таблицы превращаются в типизированные блоки. Цены и контакты дополнительно индексируются для быстрого доступа.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > article > p",
+        "xpath": "/main/article/p[5]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-009",
+      "order": 9,
+      "kind": "quote",
+      "text": "Хороший парсер объясняет, откуда взялась каждая строка отчёта.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > article > blockquote",
+        "xpath": "/main/article/blockquote"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "b-010",
+      "order": 10,
+      "kind": "paragraph",
+      "text": "В конце отчёт валидируется моделью и экспортируется в текст и JSON.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > article > p",
+        "xpath": "/main/article/p[6]"
+      },
+      "confidence": 0.9
+    }
+  ],
+  "prices": [],
+  "contacts": [],
+  "structured_data": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Как работает универсальный парсер",
+      "datePublished": "2026-12-01",
+      "author": {
+        "@type": "Person",
+        "name": "Иван Петров"
+      },
+      "description": "Разбираем конвейер очистки HTML и извлечения блоков."
+    }
+  ],
+  "stats": {
+    "nodes_total": 31,
+    "boilerplate_removed": 1,
+    "blocks_extracted": 10,
+    "blocks_deduped": 0,
+    "blocks_final": 10
+  },
+  "warnings": []
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "report_id": "rp_20261205_cf892327",
+  "url": "https://example.com",
+  "fetched_at": "2026-12-05T19:43:04.166516Z",
+  "fetch": {
+    "requested_url": "https://example.com",
+    "final_url": "https://example.com",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "size_bytes": 577,
+    "elapsed_ms": 419,
+    "renderer": "http"
+  },
+  "classification": {
+    "section": "Главная страница",
+    "type": "home",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "page_type": "home",
+        "signal": "url:^/$",
+        "weight": 0.55,
+        "detail": "URL matches ^/$"
+      },
+      {
+        "page_type": "home",
+        "signal": "url:home",
+        "weight": 0.55,
+        "detail": "URL points to the site root"
+      }
+    ]
+  },
+  "meta": {
+    "title": "Example Domain",
+    "description": null,
+    "canonical": null,
+    "lang": "en",
+    "site_name": "example.com",
+    "h1": null,
+    "og": {},
+    "jsonld_types": []
+  },
+  "blocks": [
+    {
+      "id": "b-001",
+      "order": 1,
+      "kind": "paragraph",
+      "text": "This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body > p",
+        "xpath": "/body/p"
+      },
+      "confidence": 0.9
+    }
+  ],
+  "prices": [],
+  "contacts": [],
+  "structured_data": [],
+  "stats": {
+    "nodes_total": 10,
+    "boilerplate_removed": 2,
+    "blocks_extracted": 1,
+    "blocks_deduped": 0,
+    "blocks_final": 1
+  },
+  "warnings": []
+}

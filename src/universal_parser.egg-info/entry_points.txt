@@ -1,0 +1,2 @@
+[console_scripts]
+uparse = universal_parser.cli:app

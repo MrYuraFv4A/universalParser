@@ -1,0 +1,513 @@
+{
+  "schema_version": "1.0",
+  "report_id": "rp_20261205_7b5f6578",
+  "url": "https://shop.example.com/catalog/noutbuk-acme-x1",
+  "fetched_at": "2026-12-05T19:43:03.394751Z",
+  "fetch": {
+    "requested_url": "https://shop.example.com/catalog/noutbuk-acme-x1",
+    "final_url": "https://shop.example.com/catalog/noutbuk-acme-x1",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "size_bytes": 4091,
+    "elapsed_ms": 0,
+    "renderer": "cache"
+  },
+  "classification": {
+    "section": "Карточка товара",
+    "type": "product",
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "page_type": "product",
+        "signal": "jsonld:product",
+        "weight": 0.85,
+        "detail": "JSON-LD contains product"
+      },
+      {
+        "page_type": "product",
+        "signal": "og:type=product",
+        "weight": 0.5,
+        "detail": "OpenGraph page type"
+      },
+      {
+        "page_type": "category",
+        "signal": "url:/catalog/[^/]+/?$",
+        "weight": 0.45,
+        "detail": "URL matches /catalog/[^/]+/?$"
+      },
+      {
+        "page_type": "product",
+        "signal": "url:/catalog/[^/]+/?$",
+        "weight": 0.45,
+        "detail": "URL matches /catalog/[^/]+/?$"
+      },
+      {
+        "page_type": "product",
+        "signal": "dom:price",
+        "weight": 0.45,
+        "detail": "price markup is present"
+      },
+      {
+        "page_type": "product",
+        "signal": "dom:price+stock",
+        "weight": 0.45,
+        "detail": "visible price with stock/cart action"
+      },
+      {
+        "page_type": "contacts",
+        "signal": "dom:contacts",
+        "weight": 0.35,
+        "detail": "contact words with phone/email"
+      }
+    ]
+  },
+  "meta": {
+    "title": "Ноутбук Acme X1 14\" — купить в Example Shop",
+    "description": "Лёгкий ноутбук Acme X1: 16 ГБ RAM, 512 ГБ SSD, автономность до 14 часов.",
+    "canonical": "https://shop.example.com/catalog/noutbuk-acme-x1",
+    "lang": "ru",
+    "site_name": "Example Shop",
+    "h1": "Ноутбук Acme X1",
+    "og": {
+      "og:type": "product",
+      "og:site_name": "Example Shop",
+      "og:title": "Ноутбук Acme X1",
+      "og:image": "https://shop.example.com/img/x1.jpg"
+    },
+    "jsonld_types": [
+      "Product",
+      "BreadcrumbList"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "b-001",
+      "order": 1,
+      "kind": "heading",
+      "text": "Ноутбук Acme X1",
+      "group": "Основное",
+      "heading_level": 1,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > h1",
+        "xpath": "/main/h1"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-002",
+      "order": 2,
+      "kind": "paragraph",
+      "text": "Лёгкий 14-дюймовый ноутбук для работы и учёбы.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > div.product-intro > p",
+        "xpath": "/main/div[1]/p"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-003",
+      "order": 3,
+      "kind": "list_item",
+      "text": "Вес 1,2 кг, корпус из магниевого сплава",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > ul.features > li",
+        "xpath": "/main/ul/li[1]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-004",
+      "order": 4,
+      "kind": "list_item",
+      "text": "Автономность до 14 часов",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > ul.features > li",
+        "xpath": "/main/ul/li[2]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-005",
+      "order": 5,
+      "kind": "list_item",
+      "text": "Экран 2.8K 120 Гц, 100 % sRGB",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > ul.features > li",
+        "xpath": "/main/ul/li[3]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-006",
+      "order": 6,
+      "kind": "price",
+      "text": "74 990 ₽",
+      "group": "Цена и оплата",
+      "heading_level": null,
+      "payload": {
+        "amount": "74990",
+        "currency": "RUB",
+        "price_role": "current",
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "regex",
+        "selector": "main > div.price-block > span.price",
+        "xpath": "/main/div[2]/span[1]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-007",
+      "order": 7,
+      "kind": "price",
+      "text": "89 990 ₽",
+      "group": "Цена и оплата",
+      "heading_level": null,
+      "payload": {
+        "amount": "89990",
+        "currency": "RUB",
+        "price_role": "old",
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "regex",
+        "selector": "main > div.price-block > span.price-old",
+        "xpath": "/main/div[2]/span[2]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-008",
+      "order": 8,
+      "kind": "price",
+      "text": "−16,7 %",
+      "group": "Цена и оплата",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": "discount",
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "regex",
+        "selector": "main > div.price-block > span.discount-badge",
+        "xpath": "/main/div[2]/span[3]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-009",
+      "order": 9,
+      "kind": "key_value",
+      "text": "Наличие: В наличии, 12 шт.",
+      "group": "Цена и оплата",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": "Наличие",
+        "value": "В наличии, 12 шт.",
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > div.availability",
+        "xpath": "/main/div[3]"
+      },
+      "confidence": 0.88
+    },
+    {
+      "id": "b-010",
+      "order": 10,
+      "kind": "key_value",
+      "text": "Оплата: Картой онлайн, при получении, в рассрочку 0-0-6",
+      "group": "Цена и оплата",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": "Оплата",
+        "value": "Картой онлайн, при получении, в рассрочку 0-0-6",
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > div.payment-info",
+        "xpath": "/main/div[4]"
+      },
+      "confidence": 0.88
+    },
+    {
+      "id": "b-011",
+      "order": 11,
+      "kind": "key_value",
+      "text": "Доставка: Бесплатно, завтра",
+      "group": "Цена и оплата",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": "Доставка",
+        "value": "Бесплатно, завтра",
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > div.delivery-info",
+        "xpath": "/main/div[5]"
+      },
+      "confidence": 0.88
+    },
+    {
+      "id": "b-012",
+      "order": 12,
+      "kind": "table",
+      "text": "Процессор | Intel Core i7-1360P",
+      "group": "Характеристики",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": [
+          [
+            "Процессор",
+            "Intel Core i7-1360P"
+          ],
+          [
+            "Память",
+            "16 ГБ LPDDR5"
+          ],
+          [
+            "Накопитель",
+            "512 ГБ SSD"
+          ],
+          [
+            "Экран",
+            "14\", 2880×1800, 120 Гц"
+          ],
+          [
+            "ОС",
+            "Windows 11 Pro"
+          ],
+          [
+            "Гарантия",
+            "24 месяца"
+          ]
+        ],
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > section.specs-section > table.specs",
+        "xpath": "/main/section[1]/table"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-013",
+      "order": 13,
+      "kind": "key_value",
+      "text": "Телефон: +7 (495) 123-45-67",
+      "group": "Контакты",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": "Телефон",
+        "value": "+7 (495) 123-45-67",
+        "table_rows": null,
+        "contact_type": "phone"
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > section.contacts > p",
+        "xpath": "/main/section[2]/p[1]"
+      },
+      "confidence": 0.88
+    },
+    {
+      "id": "b-014",
+      "order": 14,
+      "kind": "key_value",
+      "text": "Email: support@example.com",
+      "group": "Контакты",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": "Email",
+        "value": "support@example.com",
+        "table_rows": null,
+        "contact_type": "email"
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > section.contacts > p",
+        "xpath": "/main/section[2]/p[2]"
+      },
+      "confidence": 0.88
+    }
+  ],
+  "prices": [
+    {
+      "block_id": "b-006",
+      "amount": "74990",
+      "currency": "RUB",
+      "raw": "74 990 ₽",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.9
+    },
+    {
+      "block_id": "b-007",
+      "amount": "89990",
+      "currency": "RUB",
+      "raw": "89 990 ₽",
+      "kind": "old",
+      "label": "Старая цена",
+      "confidence": 0.9
+    },
+    {
+      "block_id": "b-008",
+      "amount": null,
+      "currency": null,
+      "raw": "−16,7 %",
+      "kind": "discount",
+      "label": "Скидка",
+      "confidence": 0.9
+    }
+  ],
+  "contacts": [
+    {
+      "block_id": "b-013",
+      "type": "phone",
+      "value": "+7 (495) 123-45-67",
+      "raw": "Телефон: +7 (495) 123-45-67",
+      "confidence": 0.88
+    },
+    {
+      "block_id": "b-014",
+      "type": "email",
+      "value": "support@example.com",
+      "raw": "Email: support@example.com",
+      "confidence": 0.88
+    }
+  ],
+  "structured_data": [
+    {
+      "@type": "Product",
+      "name": "Ноутбук Acme X1",
+      "offers": {
+        "@type": "Offer",
+        "price": "74990.00",
+        "priceCurrency": "RUB",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Каталог",
+          "item": "https://shop.example.com/catalog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ноутбуки",
+          "item": "https://shop.example.com/catalog/noutbuki"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "nodes_total": 77,
+    "boilerplate_removed": 5,
+    "blocks_extracted": 14,
+    "blocks_deduped": 0,
+    "blocks_final": 14
+  },
+  "warnings": []
+}

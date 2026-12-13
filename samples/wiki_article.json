@@ -1,0 +1,2578 @@
+{
+  "schema_version": "1.0",
+  "report_id": "rp_20261205_b412d2ad",
+  "url": "https://en.wikipedia.org/wiki/Web_scraping",
+  "fetched_at": "2026-12-05T19:43:09.924216Z",
+  "fetch": {
+    "requested_url": "https://en.wikipedia.org/wiki/Web_scraping",
+    "final_url": "https://en.wikipedia.org/wiki/Web_scraping",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "size_bytes": 248381,
+    "elapsed_ms": 148,
+    "renderer": "http"
+  },
+  "classification": {
+    "section": "Статья / новость",
+    "type": "article",
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "page_type": "article",
+        "signal": "jsonld:article",
+        "weight": 0.85,
+        "detail": "JSON-LD contains article"
+      },
+      {
+        "page_type": "product",
+        "signal": "dom:price+stock",
+        "weight": 0.45,
+        "detail": "visible price with stock/cart action"
+      },
+      {
+        "page_type": "profile",
+        "signal": "dom:profile",
+        "weight": 0.45,
+        "detail": "profile/avatar markup"
+      },
+      {
+        "page_type": "category",
+        "signal": "dom:repeated",
+        "weight": 0.4,
+        "detail": "8 repeated items (div.vector-dropdown-content)"
+      },
+      {
+        "page_type": "contacts",
+        "signal": "dom:contacts",
+        "weight": 0.35,
+        "detail": "contact words with phone/email"
+      }
+    ]
+  },
+  "meta": {
+    "title": "Web scraping - Wikipedia",
+    "description": null,
+    "canonical": "https://en.wikipedia.org/wiki/Web_scraping",
+    "lang": "en",
+    "site_name": "en.wikipedia.org",
+    "h1": "Web scraping",
+    "og": {
+      "og:title": "Web scraping - Wikipedia",
+      "og:type": "website"
+    },
+    "jsonld_types": [
+      "Article"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "b-001",
+      "order": 1,
+      "kind": "heading",
+      "text": "Web scraping",
+      "group": "Основное",
+      "heading_level": 1,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "metadata",
+        "selector": "h1",
+        "xpath": null
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "b-002",
+      "order": 2,
+      "kind": "paragraph",
+      "text": "From Wikipedia, the free encyclopedia",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "div#bodyContent > div.vector-body-before-content",
+        "xpath": "/main/div[2]/div[1]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-003",
+      "order": 3,
+      "kind": "paragraph",
+      "text": "Web scraping, web harvesting, or web data extraction is data scraping used for extracting data from websites.[1] Web scraping software may directly access the World Wide Web using the Hypertext Transfer Protocol (HTTP) or a web browser. While web scraping can be done manually by a software user, the term typically refers to automated processes implemented using a bot or web crawler. It is a form of copying in which specific data is gathered and copied from the web, typically into a central local database or spreadsheet, for later retrieval or analysis.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwCA",
+        "xpath": "/main/div[2]/div[2]/div/section[1]/p[1]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-004",
+      "order": 4,
+      "kind": "paragraph",
+      "text": "Scraping a web page involves fetching it and then extracting data from it. Fetching is the downloading of a page (which a browser does when a user views a page). Therefore, web crawling is a main component of web scraping, to fetch pages for later processing. Having fetched, extraction can take place. The content of a page may be parsed, searched and reformatted, and its data copied into a spreadsheet or loaded into a database. Web scrapers typically take something out of a page, to make use of it for another purpose somewhere else. An example would be finding and copying names and telephone numbers, companies and their URLs, or email addresses to a list (contact scraping). Another example is collecting competitors product prices for marketing purposes, which can involve gathering large-scale pricing datasets from e-commerce websites and analysing them using data science techniques such as trend analysis, predictive modelling, and competitive benchmarking.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwHA",
+        "xpath": "/main/div[2]/div[2]/div/section[1]/p[2]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-005",
+      "order": 5,
+      "kind": "paragraph",
+      "text": "Contact scraping is a type of web scraping that is used as a component of applications used for web indexing, web mining, and data mining, online price change monitoring and price comparison, product review scraping (to watch the competition), gathering real estate listings, weather data monitoring, website change detection, research, tracking online presence and reputation, web mashup, and web data integration.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwJQ",
+        "xpath": "/main/div[2]/div[2]/div/section[1]/p[3]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-006",
+      "order": 6,
+      "kind": "paragraph",
+      "text": "Web pages are built using text-based markup languages (HTML and XHTML), and frequently contain a wealth of data in text form. However, most web pages are designed for human end-users and not for ease of automated use. As a result, specialized tools and software have been developed to facilitate the scraping of web pages. Web scraping applications include market research, price comparison, content monitoring and artificial intelligence. Businesses rely on web scraping services to efficiently gather and use this data.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwMA",
+        "xpath": "/main/div[2]/div[2]/div/section[1]/p[4]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-007",
+      "order": 7,
+      "kind": "paragraph",
+      "text": "There are methods that some websites use to prevent web scraping, such as detecting and disallowing bots from crawling (viewing) their pages. In response, web scraping systems use techniques involving DOM parsing, computer vision, and natural language processing to simulate human-like browsing to enable gathering web page content for offline parsing.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwOQ",
+        "xpath": "/main/div[2]/div[2]/div/section[1]/p[5]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-008",
+      "order": 8,
+      "kind": "heading",
+      "text": "History",
+      "group": "Основное",
+      "heading_level": 2,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "h2#History",
+        "xpath": "/main/div[2]/div[2]/div/section[2]/div/h2"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-009",
+      "order": 9,
+      "kind": "paragraph",
+      "text": "After the birth of the World Wide Web in 1989, the first web robot,[2] World Wide Web Wanderer, was created in June 1993, which was intended only to measure the size of the web.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwPw",
+        "xpath": "/main/div[2]/div[2]/div/section[2]/p[1]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-010",
+      "order": 10,
+      "kind": "paragraph",
+      "text": "In December 1993, the first crawler-based web search engine, JumpStation, was launched.[3] As there were fewer websites available on the web, search engines at that time used to rely on human administrators to collect and format links. In comparison, Jump Station was the first WWW search engine to rely on a web robot.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwRw",
+        "xpath": "/main/div[2]/div[2]/div/section[2]/p[2]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-011",
+      "order": 11,
+      "kind": "paragraph",
+      "text": "In 2000, the first Web API and API crawler were created. In 2000, Salesforce and eBay launched their own API, with which programmers could access and download some of the data available to the public.[4] Since then, many websites offer web APIs for people to access their public database.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwTg",
+        "xpath": "/main/div[2]/div[2]/div/section[2]/p[3]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-012",
+      "order": 12,
+      "kind": "paragraph",
+      "text": "In the mid 2020s, the web scrapers of LLM vendors have become a major source of web traffic, using distributed web crawling to avoid detection.[5][6][7]",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwVw",
+        "xpath": "/main/div[2]/div[2]/div/section[2]/p[4]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-013",
+      "order": 13,
+      "kind": "heading",
+      "text": "Techniques",
+      "group": "Основное",
+      "heading_level": 2,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "h2#Techniques",
+        "xpath": "/main/div[2]/div[2]/div/section[3]/div/h2"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-014",
+      "order": 14,
+      "kind": "paragraph",
+      "text": "Data extraction techniques range from manual collection to sophisticated automated systems. Web scraping tools can be code-based or no-code. Commercial no-code tools use visual interfaces to configure data collection.[8] Advanced methods analyze the underlying structure of web pages to transform unstructured content into a machine-readable format. These techniques use text processing or artificial intelligence, aligning with the technical goals of the Semantic Web.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwaA",
+        "xpath": "/main/div[2]/div[2]/div/section[3]/p"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-015",
+      "order": 15,
+      "kind": "heading",
+      "text": "Human copy-and-paste",
+      "group": "Основное",
+      "heading_level": 3,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "h3#Human_copy-and-paste",
+        "xpath": "/main/div[2]/div[2]/div/section[3]/section[1]/div/h3"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-016",
+      "order": 16,
+      "kind": "paragraph",
+      "text": "The simplest form of web scraping is manual copying and pasting of data from a web page into a text file or spreadsheet. This approach requires no technical tools and can be used when automated scraping is blocked by website restrictions or when human judgment is necessary to interpret complex content. However, manual scraping is highly inefficient for large datasets, as it is time-consuming, prone to human error, and mentally exhausting. For this reason, it is generally considered impractical compared to automated methods, except in cases where automation is not feasible.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwcg",
+        "xpath": "/main/div[2]/div[2]/div/section[3]/section[1]/p"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-017",
+      "order": 17,
+      "kind": "heading",
+      "text": "Text pattern matching",
+      "group": "Основное",
+      "heading_level": 3,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "h3#Text_pattern_matching",
+        "xpath": "/main/div[2]/div[2]/div/section[3]/section[2]/div/h3"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-018",
+      "order": 18,
+      "kind": "paragraph",
+      "text": "A simple approach to extract information from web pages is to use the UNIX grep command or regular expression-matching facilities of programming languages (for instance Perl or Python), in order to find text matching a specified pattern.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwdA",
+        "xpath": "/main/div[2]/div[2]/div/section[3]/section[2]/p"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-019",
+      "order": 19,
+      "kind": "heading",
+      "text": "HTTP programming",
+      "group": "Основное",
+      "heading_level": 3,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "h3#HTTP_programming",
+        "xpath": "/main/div[2]/div[2]/div/section[3]/section[3]/div/h3"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-020",
+      "order": 20,
+      "kind": "paragraph",
+      "text": "Static and dynamic web pages can be retrieved by posting HTTP requests to the remote web server using socket programming.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mweg",
+        "xpath": "/main/div[2]/div[2]/div/section[3]/section[3]/p"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-021",
+      "order": 21,
+      "kind": "heading",
+      "text": "HTML parsing",
+      "group": "Основное",
+      "heading_level": 3,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "h3#HTML_parsing",
+        "xpath": "/main/div[2]/div[2]/div/section[3]/section[4]/div/h3"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-022",
+      "order": 22,
+      "kind": "paragraph",
+      "text": "Many websites have large collections of pages generated dynamically from an underlying structured source, like a database. Data of the same category are typically encoded into similar pages by a common script or template. In data mining, a program that detects such templates in a particular information source, extracts its content, and translates it into a relational form, is called a wrapper. Wrapper generation algorithms assume that input pages of a wrapper induction system conform to a common template and that they can be easily identified in terms of a URL common scheme.[9] Moreover, some semi-structured data query languages, such as XQuery and the HTQL, can be used to parse HTML pages and to retrieve and transform page content.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwfw",
+        "xpath": "/main/div[2]/div[2]/div/section[3]/section[4]/p"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-023",
+      "order": 23,
+      "kind": "heading",
+      "text": "DOM parsing",
+      "group": "Основное",
+      "heading_level": 3,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "h3#DOM_parsing",
+        "xpath": "/main/div[2]/div[2]/div/section[3]/section[5]/div/h3"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-024",
+      "order": 24,
+      "kind": "paragraph",
+      "text": "By using a program such as Selenium or Playwright, developers can control a web browser such as Chrome or Firefox to load, navigate, and retrieve data from websites. This method can be especially useful for scraping data from dynamic sites since a web browser will fully load each page. Once an entire page is loaded, developers can access and parse the DOM using an expression language such as XPath.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwig",
+        "xpath": "/main/div[2]/div[2]/div/section[3]/section[5]/p"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-025",
+      "order": 25,
+      "kind": "heading",
+      "text": "Vertical aggregation",
+      "group": "Основное",
+      "heading_level": 3,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "h3#Vertical_aggregation",
+        "xpath": "/main/div[2]/div[2]/div/section[3]/section[6]/div/h3"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-026",
+      "order": 26,
+      "kind": "paragraph",
+      "text": "There are several companies that have developed vertical specific harvesting platforms. These platforms create and monitor a multitude of \"bots\" for specific verticals with no \"man in the loop\" (no direct human involvement), and no work related to a specific target site. The preparation involves establishing the knowledge base for the entire vertical and then the platform creates the bots automatically. The platform's robustness is measured by the quality of the information it retrieves (usually number of fields) and its scalability (how quick it can scale up to hundreds or thousands of sites). This scalability is mostly used to target the Long Tail of sites that common aggregators find complicated or too labor-intensive to harvest content from.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwkg",
+        "xpath": "/main/div[2]/div[2]/div/section[3]/section[6]/p"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-027",
+      "order": 27,
+      "kind": "heading",
+      "text": "Semantic annotation recognizing",
+      "group": "Основное",
+      "heading_level": 3,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "h3#Semantic_annotation_recognizing",
+        "xpath": "/main/div[2]/div[2]/div/section[3]/section[7]/div/h3"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-028",
+      "order": 28,
+      "kind": "paragraph",
+      "text": "The pages being scraped may embrace metadata or semantic markups and annotations, which can be used to locate specific data snippets. If the annotations are embedded in the pages, as Microformat does, this technique can be viewed as a special case of DOM parsing. In another case, the annotations, organized into a semantic layer,[10] are stored and managed separately from the web pages, so the scrapers can retrieve data schema and instructions from this layer before scraping the pages.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwlQ",
+        "xpath": "/main/div[2]/div[2]/div/section[3]/section[7]/p"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-029",
+      "order": 29,
+      "kind": "heading",
+      "text": "Computer vision web-page analysis",
+      "group": "Основное",
+      "heading_level": 3,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "h3#Computer_vision_web-page_analysis",
+        "xpath": "/main/div[2]/div[2]/div/section[3]/section[8]/div/h3"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-030",
+      "order": 30,
+      "kind": "paragraph",
+      "text": "There are efforts using machine learning and computer vision that attempt to identify and extract information from web pages by interpreting pages visually as a human being might.[11]",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwnQ",
+        "xpath": "/main/div[2]/div[2]/div/section[3]/section[8]/p"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-031",
+      "order": 31,
+      "kind": "heading",
+      "text": "Legal issues",
+      "group": "Основное",
+      "heading_level": 2,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "h2#Legal_issues",
+        "xpath": "/main/div[2]/div[2]/div/section[4]/div/h2"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-032",
+      "order": 32,
+      "kind": "paragraph",
+      "text": "The legality of web scraping varies across the world. In general, web scraping may be against the terms of service of some websites, but the enforceability of these terms is unclear.[12]",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwpg",
+        "xpath": "/main/div[2]/div[2]/div/section[4]/p"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-033",
+      "order": 33,
+      "kind": "heading",
+      "text": "United States",
+      "group": "Основное",
+      "heading_level": 3,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "h3#United_States",
+        "xpath": "/main/div[2]/div[2]/div/section[4]/section[1]/div/h3"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-034",
+      "order": 34,
+      "kind": "paragraph",
+      "text": "In the United States, website owners can use three major legal claims to prevent undesired web scraping: (1) copyright infringement (compilation), (2) violation of the Computer Fraud and Abuse Act (\"CFAA\"), and (3) trespass to chattel.[13] However, the effectiveness of these claims relies upon meeting various criteria, and the case law is still evolving. For example, with regard to copyright, while outright duplication of original expression will in many cases be illegal, in the United States the courts ruled in Feist Publications v. Rural Telephone Service that duplication of facts is allowable.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwrQ",
+        "xpath": "/main/div[2]/div[2]/div/section[4]/section[1]/p[1]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-035",
+      "order": 35,
+      "kind": "paragraph",
+      "text": "U.S. courts have acknowledged that users of \"scrapers\" or \"robots\" may be held liable for committing trespass to chattels,[14][15] which involves a computer system itself being considered personal property upon which the user of a scraper is trespassing. The best known of these cases, eBay v. Bidder's Edge, resulted in an injunction ordering Bidder's Edge to stop accessing, collecting, and indexing auctions from the eBay web site. This case involved automatic placing of bids, known as auction sniping. However, in order to succeed on a claim of trespass to chattels, the plaintiff must demonstrate that the defendant intentionally and without authorization interfered with the plaintiff's possessory interest in the computer system and that the defendant's unauthorized use caused damage to the plaintiff. Not all cases of web spidering brought before the courts have been considered trespass to chattels.[16]",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwtw",
+        "xpath": "/main/div[2]/div[2]/div/section[4]/section[1]/p[2]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-036",
+      "order": 36,
+      "kind": "paragraph",
+      "text": "One of the first major tests of screen scraping involved American Airlines (AA), and a firm called FareChase.[17] AA successfully obtained an injunction from a Texas trial court, stopping FareChase from selling software that enables users to compare online fares if the software also searches AA's website. The airline argued that FareChase's websearch software trespassed on AA's servers when it collected the publicly available data. FareChase filed an appeal in March 2003. By June, FareChase and AA agreed to settle and the appeal was dropped.[18]",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwyw",
+        "xpath": "/main/div[2]/div[2]/div/section[4]/section[1]/p[3]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-037",
+      "order": 37,
+      "kind": "paragraph",
+      "text": "Southwest Airlines has also challenged screen-scraping practices, and has involved both FareChase and another firm, Outtask, in a legal claim. Southwest Airlines charged that the screen-scraping is Illegal since it is an example of \"Computer Fraud and Abuse\" and has led to \"Damage and Loss\" and \"Unauthorized Access\" of Southwest's site. It also constitutes \"Interference with Business Relations\", \"Trespass\", and \"Harmful Access by Computer\". They also claimed that screen-scraping constitutes what is legally known as \"Misappropriation and Unjust Enrichment\", as well as being a breach of the web site's user agreement. Outtask denied all these claims, claiming that the prevailing law, in this case, should be US Copyright law and that under copyright, the pieces of information being scraped would not be subject to copyright protection. Although the cases were never resolved in the Supreme Court of the United States, FareChase was eventually shuttered by parent company Yahoo!, and Outtask was purchased by travel expense company Concur.[19] In 2012, a startup called 3Taps scraped classified housing ads from Craigslist. Craigslist sent 3Taps a cease-and-desist letter and blocked their IP addresses and later sued, in Craigslist v. 3Taps. The court held that the cease-and-desist letter and IP blocking was sufficient for Craigslist to properly claim that 3Taps had violated the Computer Fraud and Abuse Act (CFAA).",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mw1w",
+        "xpath": "/main/div[2]/div[2]/div/section[4]/section[1]/p[4]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-038",
+      "order": 38,
+      "kind": "paragraph",
+      "text": "Although these are early scraping decisions, and the theories of liability are not uniform, it is difficult to ignore a pattern emerging that the courts are prepared to protect proprietary content on commercial sites from uses which are undesirable to the owners of such sites. However, the degree of protection for such content is not settled and will depend on the type of access made by the scraper, the amount of information accessed and copied, the degree to which the access adversely affects the site owner's system and the types and manner of prohibitions on such conduct.[20]",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mw4w",
+        "xpath": "/main/div[2]/div[2]/div/section[4]/section[1]/p[5]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-039",
+      "order": 39,
+      "kind": "paragraph",
+      "text": "While the law in this area becomes more settled, entities contemplating using scraping programs to access a public web site should also consider whether such action is authorized by reviewing the terms of use and other terms or notices posted on or made available through the site. In Cvent Inc. v. Eventbrite Inc. (2010), the United States district court for the eastern district of Virginia, ruled that the terms of use should be brought to the users' attention in order for a browsewrap contract or license to be enforceable.[21] In a 2014 case, filed in the United States District Court for the Eastern District of Pennsylvania,[22] e-commerce site QVC objected to the Pinterest-like shopping aggregator Resultly's 'scraping of QVC's site for real-time pricing data. QVC alleges that Resultly \"excessively crawled\" QVC's retail site (allegedly sending 200-300 search requests to QVC's website per minute, sometimes to up to 36,000 requests per minute) which caused QVC's site to crash for two days, resulting in lost sales for QVC.[23] QVC's complaint alleges that the defendant disguised its web crawler to mask its source IP address and thus prevented QVC from quickly repairing the problem. This is a particularly interesting scraping case because QVC is seeking damages for the unavailability of their website, which QVC claims was caused by Resultly.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mw6A",
+        "xpath": "/main/div[2]/div[2]/div/section[4]/section[1]/p[6]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-040",
+      "order": 40,
+      "kind": "paragraph",
+      "text": "In the plaintiff's web site during the period of this trial, the terms of use link are displayed among all the links of the site, at the bottom of the page as most sites on the internet. This ruling contradicts the Irish ruling described below. The court also rejected the plaintiff's argument that the browse-wrap restrictions were enforceable in view of Virginia's adoption of the Uniform Computer Information Transactions Act (UCITA)—a uniform law that many believed was in favor on common browse-wrap contracting practices.[24]",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mw_A",
+        "xpath": "/main/div[2]/div[2]/div/section[4]/section[1]/p[7]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-041",
+      "order": 41,
+      "kind": "paragraph",
+      "text": "In Facebook, Inc. v. Power Ventures, Inc., a district court ruled in 2012 that Power Ventures could not scrape Facebook pages on behalf of a Facebook user. The case is on appeal, and the Electronic Frontier Foundation filed a brief in 2015 asking that it be overturned.[25][26] In Associated Press v. Meltwater U.S. Holdings, Inc., a court in the US held Meltwater liable for scraping and republishing news information from the Associated Press, but a court in the United Kingdom held in favor of Meltwater.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwAQE",
+        "xpath": "/main/div[2]/div[2]/div/section[4]/section[1]/p[8]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-042",
+      "order": 42,
+      "kind": "paragraph",
+      "text": "The Ninth Circuit ruled in 2019 that web scraping did not violate the CFAA in hiQ Labs v. LinkedIn. The case was appealed to the United States Supreme Court, which returned the case to the Ninth Circuit to reconsider the case in light of the 2021 Supreme Court decision in Van Buren v. United States which narrowed the applicability of the CFAA.[27] On this review, the Ninth Circuit upheld their prior decision.[28]",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwAQ8",
+        "xpath": "/main/div[2]/div[2]/div/section[4]/section[1]/p[9]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-043",
+      "order": 43,
+      "kind": "heading",
+      "text": "European Union",
+      "group": "Основное",
+      "heading_level": 3,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "h3#European_Union",
+        "xpath": "/main/div[2]/div[2]/div/section[4]/section[2]/div/h3"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-044",
+      "order": 44,
+      "kind": "paragraph",
+      "text": "In February 2006, the Danish Maritime and Commercial Court (Copenhagen) ruled that systematic crawling, indexing, and deep linking by portal site ofir.dk of real estate site Home.dk does not conflict with Danish law or the database directive of the European Union.[29]",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwASM",
+        "xpath": "/main/div[2]/div[2]/div/section[4]/section[2]/p[1]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-045",
+      "order": 45,
+      "kind": "paragraph",
+      "text": "In a February 2010 case complicated by matters of jurisdiction, Ireland's High Court delivered a verdict that illustrates the inchoate state of developing case law. In the case of Ryanair Ltd v Billigfluege.de GmbH, Ireland's High Court ruled Ryanair's \"click-wrap\" agreement to be legally binding. In contrast to the findings of the United States District Court Eastern District of Virginia and those of the Danish Maritime and Commercial Court, Justice Michael Hanna ruled that the hyperlink to Ryanair's terms and conditions was plainly visible, and that placing the onus on the user to agree to terms and conditions in order to gain access to online services is sufficient to comprise a contractual relationship.[30] The decision is under appeal in Ireland's Supreme Court.[31]",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwASs",
+        "xpath": "/main/div[2]/div[2]/div/section[4]/section[2]/p[2]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-046",
+      "order": 46,
+      "kind": "paragraph",
+      "text": "On April 30, 2020, the French Data Protection Authority (CNIL) released new guidelines on web scraping.[32] The CNIL guidelines made it clear that publicly available data is still personal data and cannot be repurposed without the knowledge of the person to whom that data belongs.[33]",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwATk",
+        "xpath": "/main/div[2]/div[2]/div/section[4]/section[2]/p[3]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-047",
+      "order": 47,
+      "kind": "heading",
+      "text": "Australia",
+      "group": "Основное",
+      "heading_level": 3,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "h3#Australia",
+        "xpath": "/main/div[2]/div[2]/div/section[4]/section[3]/div/h3"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-048",
+      "order": 48,
+      "kind": "paragraph",
+      "text": "In Australia, the Spam Act 2003 outlaws some forms of web harvesting, although this only applies to email addresses.[34][35]",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwAUM",
+        "xpath": "/main/div[2]/div[2]/div/section[4]/section[3]/p"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-049",
+      "order": 49,
+      "kind": "heading",
+      "text": "India",
+      "group": "Основное",
+      "heading_level": 3,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "h3#India",
+        "xpath": "/main/div[2]/div[2]/div/section[4]/section[4]/div/h3"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-050",
+      "order": 50,
+      "kind": "paragraph",
+      "text": "Besides a few cases dealing with IPR infringement, Indian courts have not expressly ruled on the legality of web scraping. However, since all common forms of electronic contracts are enforceable in India, violating the terms of use prohibiting data scraping will be a violation of the contract law. It will also violate the Information Technology Act, 2000, which penalizes unauthorized access to a computer resource or extracting data from a computer resource.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwAU4",
+        "xpath": "/main/div[2]/div[2]/div/section[4]/section[4]/p"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-051",
+      "order": 51,
+      "kind": "heading",
+      "text": "Methods to prevent web scraping",
+      "group": "Основное",
+      "heading_level": 2,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "h2#Methods_to_prevent_web_scraping",
+        "xpath": "/main/div[2]/div[2]/div/section[5]/div/h2"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-052",
+      "order": 52,
+      "kind": "paragraph",
+      "text": "The administrator of a website can use various measures to stop or slow a bot. Some techniques include:",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "p#mwAVE",
+        "xpath": "/main/div[2]/div[2]/div/section[5]/p"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-053",
+      "order": 53,
+      "kind": "list_item",
+      "text": "Blocking an IP address either manually or based on criteria such as geolocation and DNSRBL. This will also block all browsing from that address and is ineffective against distributed web crawling. [ 6 ]",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#mwAVM",
+        "xpath": "/main/div[2]/div[2]/div/section[5]/ul/li[1]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-054",
+      "order": 54,
+      "kind": "list_item",
+      "text": "Disabling any web service API that the website's system might expose.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#mwAVs",
+        "xpath": "/main/div[2]/div[2]/div/section[5]/ul/li[2]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-055",
+      "order": 55,
+      "kind": "list_item",
+      "text": "Bots sometimes declare who they are (using user agent strings ) and can be blocked on that basis using robots.txt; ' googlebot ' is an example. Other bots make no distinction between themselves and a human using a browser.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#mwAV4",
+        "xpath": "/main/div[2]/div[2]/div/section[5]/ul/li[3]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-056",
+      "order": 56,
+      "kind": "list_item",
+      "text": "Bots can be blocked by monitoring excess traffic.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#mwAWM",
+        "xpath": "/main/div[2]/div[2]/div/section[5]/ul/li[4]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-057",
+      "order": 57,
+      "kind": "list_item",
+      "text": "Bots can sometimes be blocked with tools to verify that it is a real person accessing the site, like a CAPTCHA. Bots are sometimes coded to explicitly break specific CAPTCHA patterns or may employ third-party services that use human labor to read and respond in real-time to CAPTCHA challenges. They can be triggered because the bot is: 1) making too many requests in a short time, 2) using low-quality proxies, or 3) not covering the web scraper’s fingerprint properly. [ 36 ]",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#mwAWQ",
+        "xpath": "/main/div[2]/div[2]/div/section[5]/ul/li[5]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-058",
+      "order": 58,
+      "kind": "key_value",
+      "text": "Commercial anti-bot services: Companies offer anti-bot and anti-scraping services for websites. A few web application firewalls have limited bot detection capabilities as well. However, many such solutions are not very effective. [ 37 ]",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": "Commercial anti-bot services",
+        "value": "Companies offer anti-bot and anti-scraping services for websites. A few web application firewalls have limited bot detection capabilities as well. However, many such solutions are not very effective. [ 37 ]",
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#mwAWo",
+        "xpath": "/main/div[2]/div[2]/div/section[5]/ul/li[6]"
+      },
+      "confidence": 0.88
+    },
+    {
+      "id": "b-059",
+      "order": 59,
+      "kind": "list_item",
+      "text": "Locating bots with a honeypot or other method to identify the IP addresses of automated crawlers.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#mwAXA",
+        "xpath": "/main/div[2]/div[2]/div/section[5]/ul/li[7]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-060",
+      "order": 60,
+      "kind": "list_item",
+      "text": "Obfuscation using CSS sprites to display such data as telephone numbers or email addresses, at the cost of accessibility to screen reader users.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#mwAXI",
+        "xpath": "/main/div[2]/div[2]/div/section[5]/ul/li[8]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-061",
+      "order": 61,
+      "kind": "list_item",
+      "text": "Because bots rely on consistency in the front-end code of a target website, adding small variations to the HTML/CSS surrounding important data and navigation elements would require more human involvement in the initial set up of a bot and if done effectively may render the target website too difficult to scrape due to the diminished ability to automate the scraping process.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#mwAXc",
+        "xpath": "/main/div[2]/div[2]/div/section[5]/ul/li[9]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-062",
+      "order": 62,
+      "kind": "list_item",
+      "text": "Websites can declare if crawling is allowed or not in the robots.txt file and allow partial access, limit the crawl rate, specify the optimal time to crawl and more.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#mwAXg",
+        "xpath": "/main/div[2]/div[2]/div/section[5]/ul/li[10]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-063",
+      "order": 63,
+      "kind": "list_item",
+      "text": "Trapping bots in a tarpit, feeding them nonsensical data to poison their dataset. This method is particularly effective against bots which ignore robots.txt files. [ 38 ]",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#mwAXo",
+        "xpath": "/main/div[2]/div[2]/div/section[5]/ul/li[11]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-064",
+      "order": 64,
+      "kind": "key_value",
+      "text": "TLS Fingerprinting: Modern security systems analyze the Transport Layer Security (TLS) handshake to identify the client application. Different clients (e.g., Google Chrome vs. a Python script) send cryptographic ciphers and extensions in unique orders. This creates a unique \"fingerprint\" (such as a JA3 signature) that allows servers to detect and block automated scripts regardless of their IP address. [ 39 ] [ 40 ]",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": "TLS Fingerprinting",
+        "value": "Modern security systems analyze the Transport Layer Security (TLS) handshake to identify the client application. Different clients (e.g., Google Chrome vs. a Python script) send cryptographic ciphers and extensions in unique orders. This creates a unique \"fingerprint\" (such as a JA3 signature) that allows servers to detect and block automated scripts regardless of their IP address. [ 39 ] [ 40 ]",
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#mwAYE",
+        "xpath": "/main/div[2]/div[2]/div/section[5]/ul/li[12]"
+      },
+      "confidence": 0.88
+    },
+    {
+      "id": "b-065",
+      "order": 65,
+      "kind": "list_item",
+      "text": "Proof of work challenge like Anubis (software).",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#mwAY8",
+        "xpath": "/main/div[2]/div[2]/div/section[5]/ul/li[13]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-066",
+      "order": 66,
+      "kind": "heading",
+      "text": "See also",
+      "group": "Основное",
+      "heading_level": 2,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "h2#See_also",
+        "xpath": "/main/div[2]/div[2]/div/section[6]/div/h2"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-067",
+      "order": 67,
+      "kind": "heading",
+      "text": "References",
+      "group": "Основное",
+      "heading_level": 2,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "h2#References",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[1]/h2"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-068",
+      "order": 68,
+      "kind": "list_item",
+      "text": "↑ Thapelo, Tsaone Swaabow; Namoshe, Molaletsa; Matsebe, Oduetse; Motshegwa, Tshiamo; Bopape, Mary-Jane Morongwa (2021-07-28). \"SASSCAL WebSAPI: A Web Scraping Application Programming Interface to Support Access to SASSCAL's Weather Data\". Data Science Journal. 20 24. doi: 10.5334/dsj-2021-024. ISSN 1683-1470. S2CID 237719804.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-1",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[1]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-069",
+      "order": 69,
+      "kind": "list_item",
+      "text": "↑ \"Search Engine History.com\". Search Engine History. Retrieved November 26, 2019.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-2",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[2]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-070",
+      "order": 70,
+      "kind": "list_item",
+      "text": "↑ Miller, Joe (2013-09-04). \"Jonathon Fletcher: forgotten father of the search engine\". BBC News. Retrieved 2026-11-28.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-3",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[3]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-071",
+      "order": 71,
+      "kind": "list_item",
+      "text": "↑ \"eBay, API's, and the Connected Web\". THE HISTORY OF THE WEB. 3 September 1995. Retrieved June 23, 2025.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-4",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[4]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-072",
+      "order": 72,
+      "kind": "list_item",
+      "text": "↑ page, Peter Hallarchive. \"Cloudflare will now, by default, block AI bots from crawling its clients' websites\". MIT Technology Review. Retrieved 2026-07-23.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-5",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[5]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-073",
+      "order": 73,
+      "kind": "list_item",
+      "text": "1 2 \"What Is the Grass Network, and How Much Token Can You Actually Earn Sharing Bandwidth for AI?\". TerabyteTriangle. 2026-05-30. Retrieved 2026-07-23.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-:0-6",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[6]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-074",
+      "order": 74,
+      "kind": "key_value",
+      "text": "↑ \"LLMs and You: How AI Labs Use the Grass Network | Grass Blog\". GrassArmy. Retrieved 2026-07-23.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": "↑ \"LLMs and You",
+        "value": "How AI Labs Use the Grass Network | Grass Blog\". GrassArmy. Retrieved 2026-07-23.",
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-7",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[7]"
+      },
+      "confidence": 0.88
+    },
+    {
+      "id": "b-075",
+      "order": 75,
+      "kind": "list_item",
+      "text": "↑ Baier, Daniel; Decker, Reinhold; Asenova, Yana (2025-03-12). \"Collecting and Analyzing User-Generated Content for Decision Support in Marketing Management: An Overview of Methods and Use Cases\". Schmalenbach Journal of Business Research. 77: 419– 455. doi: 10.1007/s41471-025-00208-7.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-8",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[8]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-076",
+      "order": 76,
+      "kind": "list_item",
+      "text": "↑ Song, Ruihua; Microsoft Research (Sep 14, 2007). \"Joint optimization of wrapper generation and template detection\" ( (PDF) ). Proceedings of the 13th ACM SIGKDD international conference on Knowledge discovery and data mining. p.894. doi: 10.1145/1281192.1281287. ISBN 9781595936097. S2CID 833565. Archived from the original on October 11, 2016.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-9",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[9]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-077",
+      "order": 77,
+      "kind": "list_item",
+      "text": "↑ Semantic annotation based web scraping",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-10",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[10]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-078",
+      "order": 78,
+      "kind": "list_item",
+      "text": "↑ Roush, Wade (2012-07-25). \"Diffbot Is Using Computer Vision to Reinvent the Semantic Web\". Xconomy. www.xconomy.com. Retrieved 2013-03-15.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-11",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[11]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-079",
+      "order": 79,
+      "kind": "list_item",
+      "text": "↑ \"FAQ about linking– Are website terms of use binding contracts?\". www.chillingeffects.org. 2007-08-20. Archived from the original on 2002-03-08. Retrieved 2007-08-20.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-12",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[12]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-080",
+      "order": 80,
+      "kind": "list_item",
+      "text": "↑ Kenneth, Hirschey, Jeffrey (2014-01-01). \"Symbiotic Relationships: Pragmatic Acceptance of Data Scraping\". Berkeley Technology Law Journal. 29 (4). doi: 10.15779/Z38B39B. ISSN 1086-3818. {{ cite journal }}: CS1 maint: multiple names: authors list ( link )",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-13",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[13]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-081",
+      "order": 81,
+      "kind": "list_item",
+      "text": "↑ \"Internet Law, Ch. 06: Trespass to Chattels\". www.tomwbell.com. 2007-08-20. Retrieved 2007-08-20.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-14",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[14]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-082",
+      "order": 82,
+      "kind": "list_item",
+      "text": "↑ \"What are the \"trespass to chattels\" claims some companies or website owners have brought?\". www.chillingeffects.org. 2007-08-20. Archived from the original on 2002-03-08. Retrieved 2007-08-20.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-15",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[15]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-083",
+      "order": 83,
+      "kind": "list_item",
+      "text": "↑ \"Ticketmaster Corp. v. Tickets.com, Inc\". 2007-08-20. Retrieved 2007-08-20.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-16",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[16]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-084",
+      "order": 84,
+      "kind": "list_item",
+      "text": "↑ \"American Airlines v. FareChase\" (PDF). 2007-08-20. Archived from the original (PDF) on 2011-07-23. Retrieved 2007-08-20.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-17",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[17]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-085",
+      "order": 85,
+      "kind": "list_item",
+      "text": "↑ \"American Airlines, FareChase Settle Suit\". The Free Library. 2003-06-13. Archived from the original on 2016-03-05. Retrieved 2012-02-26.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-18",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[18]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-086",
+      "order": 86,
+      "kind": "list_item",
+      "text": "↑ Imperva (2011). Detecting and Blocking Site Scraping Attacks. Imperva white paper.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-impervawp2011-19",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[19]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-087",
+      "order": 87,
+      "kind": "list_item",
+      "text": "↑ Adler, Kenneth A. (2003-07-29). \"Controversy Surrounds 'Screen Scrapers': Software Helps Users Access Web Sites But Activity by Competitors Comes Under Scrutiny\". Archived from the original on 2011-02-11. Retrieved 2010-10-27.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-20",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[20]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-088",
+      "order": 88,
+      "kind": "list_item",
+      "text": "↑ \"CVENT, Inc. v. Eventbrite, Inc., et al\" (PDF). 2014-11-24. Archived from the original (PDF) on 2013-09-21. Retrieved 2015-11-05.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-21",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[21]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-089",
+      "order": 89,
+      "kind": "list_item",
+      "text": "↑ \"QVC Inc. v. Resultly LLC, No. 14-06714 (E.D. Pa. filed Nov. 24, 2014)\". United States District Court for the Eastern District of Pennsylvania. Retrieved 5 November 2015.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-22",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[22]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-090",
+      "order": 90,
+      "kind": "list_item",
+      "text": "↑ Neuburger, Jeffrey D (5 December 2014). \"QVC Sues Shopping App for Web Scraping That Allegedly Triggered Site Outage\". The National Law Review. Proskauer Rose LLP. Retrieved 5 November 2015.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-23",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[23]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-091",
+      "order": 91,
+      "kind": "list_item",
+      "text": "↑ \"Did Iqbal/Twombly Raise the Bar for Browsewrap Claims?\" (PDF). 2010-09-17. Archived from the original (PDF) on 2011-07-23. Retrieved 2010-10-27.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-24",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[24]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-092",
+      "order": 92,
+      "kind": "list_item",
+      "text": "↑ \"Facebook v. Power Ventures\". Electronic Frontier Foundation. July 2011. Retrieved 2016-05-24.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-26",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[26]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-093",
+      "order": 93,
+      "kind": "list_item",
+      "text": "↑ Chung, Andrew (June 14, 2021). \"U.S. Supreme Court revives LinkedIn bid to shield personal data\". Reuters. Retrieved June 14, 2021.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-27",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[27]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-094",
+      "order": 94,
+      "kind": "list_item",
+      "text": "↑ Whittaker, Zack (18 April 2022). \"Web scraping is legal, US appeals court reaffirms\". TechCrunch.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-28",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[28]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-095",
+      "order": 95,
+      "kind": "list_item",
+      "text": "↑ \"UDSKRIFT AF SØ- & HANDELSRETTENS DOMBOG\" (PDF) (in Danish). bvhd.dk. 2006-02-24. Archived from the original (PDF) on 2007-10-12. Retrieved 2007-05-30.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-29",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[29]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-096",
+      "order": 96,
+      "kind": "list_item",
+      "text": "↑ \"High Court of Ireland Decisions >> Ryanair Ltd -v- Billigfluege.de GMBH 2010 IEHC 47 (26 February 2010)\". British and Irish Legal Information Institute. 2010-02-26. Retrieved 2012-04-19.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-30",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[30]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-097",
+      "order": 97,
+      "kind": "list_item",
+      "text": "↑ Matthews, Áine (June 2010). \"Intellectual Property: Website Terms of Use\". Issue 26: June 2010. LK Shields Solicitors Update. p.03. Archived from the original on 2012-06-24. Retrieved 2012-04-19.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-31",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[31]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-098",
+      "order": 98,
+      "kind": "list_item",
+      "text": "↑ \"La réutilisation des données publiquement accessibles en ligne à des fins de démarchage commercial | CNIL\". www.cnil.fr (in French). Retrieved 2020-07-05.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-32",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[32]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-099",
+      "order": 99,
+      "kind": "list_item",
+      "text": "↑ FindDataLab.com (2020-06-09). \"Can You Still Perform Web Scraping With The New CNIL Guidelines?\". Medium. Retrieved 2020-07-05.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-33",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[33]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-100",
+      "order": 100,
+      "kind": "list_item",
+      "text": "↑ National Office for the Information Economy (February 2004). \"Spam Act 2003: An overview for business\". Australian Communications Authority. p.6. Archived from the original on 2019-12-03. Retrieved 2017-12-07.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-34",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[34]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-101",
+      "order": 101,
+      "kind": "list_item",
+      "text": "↑ National Office for the Information Economy (February 2004). \"Spam Act 2003: A practical guide for business\" (PDF). Australian Communications Authority. p.20. Retrieved 2017-12-07.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-35",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[35]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-102",
+      "order": 102,
+      "kind": "list_item",
+      "text": "↑ \"Web Scraping for Beginners: A Guide 2024\". Proxyway. 2023-08-31. Retrieved 2024-03-15.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-36",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[36]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-103",
+      "order": 103,
+      "kind": "list_item",
+      "text": "↑ Mayank Dhiman Breaking Fraud & Bot Detection Solutions OWASP AppSec Cali' 2018 Retrieved February 10, 2018.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-37",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[37]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-104",
+      "order": 104,
+      "kind": "list_item",
+      "text": "↑ Belanger, Ashley (28 January 2025). \"AI haters build tarpits to trap and trick AI scrapers that ignore robots.txt\". Ars Technica.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-38",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[38]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-105",
+      "order": 105,
+      "kind": "list_item",
+      "text": "↑ \"JA3 - A method for profiling SSL/TLS Clients\". Salesforce Engineering. Retrieved 2026-01-27.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-SalesforceJA3-39",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[39]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-106",
+      "order": 106,
+      "kind": "list_item",
+      "text": "↑ Ermakovich, Sergey. \"What Is Web Scraping?\". HasData. Retrieved 2026-01-27.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "li#cite_note-HasDataTLS-40",
+        "xpath": "/main/div[2]/div[2]/div/section[7]/div[2]/div/ol/li[40]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-107",
+      "order": 107,
+      "kind": "table",
+      "text": "This article has multiple issues. Please help improve it or discuss these issues on the talk page. (Learn how and when to remove these messages) This article…",
+      "group": "Характеристики",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": [
+          [
+            "",
+            "This article has multiple issues. Please help improve it or discuss these issues on the talk page. (Learn how and when to remove these messages) This article needs to be updated. Please help update this article to reflect recent events or newly available information. (November 2026)This article needs more citations. Please help improve this article by adding citations to reliable sources. Unsourced material may be challenged and removed.Find sources:\"Web scraping\"–news · newspapers · books · scholar · JSTOR (April 2023) (Learn how and when to remove this message) (Learn how and when to remove this message)"
+          ],
+          [
+            "",
+            "This article needs to be updated. Please help update this article to reflect recent events or newly available information. (November 2026)"
+          ],
+          [
+            "",
+            "This article needs more citations. Please help improve this article by adding citations to reliable sources. Unsourced material may be challenged and removed.Find sources:\"Web scraping\"–news · newspapers · books · scholar · JSTOR (April 2023) (Learn how and when to remove this message)"
+          ]
+        ],
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "section#mwAQ > table.box-Multiple_issues.plainlinks",
+        "xpath": "/main/div[2]/div[2]/div/section[1]/table"
+      },
+      "confidence": 0.9
+    }
+  ],
+  "prices": [],
+  "contacts": [],
+  "structured_data": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "name": "Web scraping",
+      "url": "https://en.wikipedia.org/wiki/Web_scraping",
+      "sameAs": "http://www.wikidata.org/entity/Q665452",
+      "mainEntity": "http://www.wikidata.org/entity/Q665452",
+      "author": {
+        "@type": "Organization",
+        "name": "Contributors to Wikimedia projects"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Wikimedia Foundation, Inc.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.wikimedia.org/static/images/wmf-hor-googpub.png"
+        }
+      },
+      "datePublished": "2005-09-17T18:57:30Z",
+      "dateModified": "2026-11-27T20:15:21Z",
+      "headline": "data scraping used for extracting data from websites"
+    }
+  ],
+  "stats": {
+    "nodes_total": 1982,
+    "boilerplate_removed": 165,
+    "blocks_extracted": 106,
+    "blocks_deduped": 0,
+    "blocks_final": 107
+  },
+  "warnings": []
+}

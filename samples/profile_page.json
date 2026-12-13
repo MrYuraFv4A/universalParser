@@ -1,0 +1,311 @@
+{
+  "schema_version": "1.0",
+  "report_id": "rp_20261205_85fe4406",
+  "url": "https://example.com/user/ivan",
+  "fetched_at": "2026-12-05T19:43:03.449655Z",
+  "fetch": {
+    "requested_url": "https://example.com/user/ivan",
+    "final_url": "https://example.com/user/ivan",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "size_bytes": 1784,
+    "elapsed_ms": 0,
+    "renderer": "cache"
+  },
+  "classification": {
+    "section": "Страница пользователя",
+    "type": "profile",
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "page_type": "profile",
+        "signal": "jsonld:profilepage",
+        "weight": 0.85,
+        "detail": "JSON-LD contains profilepage"
+      },
+      {
+        "page_type": "article",
+        "signal": "dom:article",
+        "weight": 0.45,
+        "detail": "article markup or long article body"
+      },
+      {
+        "page_type": "profile",
+        "signal": "url:/user/",
+        "weight": 0.45,
+        "detail": "URL matches /user/"
+      },
+      {
+        "page_type": "profile",
+        "signal": "dom:profile",
+        "weight": 0.45,
+        "detail": "profile/avatar markup"
+      }
+    ]
+  },
+  "meta": {
+    "title": "Иван Петров — профиль пользователя",
+    "description": null,
+    "canonical": null,
+    "lang": "ru",
+    "site_name": "example.com",
+    "h1": "Иван Петров",
+    "og": {},
+    "jsonld_types": [
+      "ProfilePage"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "b-001",
+      "order": 1,
+      "kind": "heading",
+      "text": "Иван Петров",
+      "group": "Основное",
+      "heading_level": 1,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body > main > div.profile-card > h1",
+        "xpath": "/body/main/div/h1"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-002",
+      "order": 2,
+      "kind": "paragraph",
+      "text": "Backend-разработчик, пишет про Python и парсинг сайтов.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body > main > div.profile-card > p.bio",
+        "xpath": "/body/main/div/p"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-003",
+      "order": 3,
+      "kind": "key_value",
+      "text": "Подписчики: 1 234",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": "Подписчики",
+        "value": "1 234",
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body > main > div.profile-card > ul.profile-stats > li",
+        "xpath": "/body/main/div/ul/li[1]"
+      },
+      "confidence": 0.88
+    },
+    {
+      "id": "b-004",
+      "order": 4,
+      "kind": "key_value",
+      "text": "Публикации: 56",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": "Публикации",
+        "value": "56",
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body > main > div.profile-card > ul.profile-stats > li",
+        "xpath": "/body/main/div/ul/li[2]"
+      },
+      "confidence": 0.88
+    },
+    {
+      "id": "b-005",
+      "order": 5,
+      "kind": "key_value",
+      "text": "Город: Москва",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": "Город",
+        "value": "Москва",
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body > main > div.profile-card > ul.profile-stats > li",
+        "xpath": "/body/main/div/ul/li[3]"
+      },
+      "confidence": 0.88
+    },
+    {
+      "id": "b-006",
+      "order": 6,
+      "kind": "heading",
+      "text": "Последние публикации",
+      "group": "Основное",
+      "heading_level": 2,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body > main > section.user-posts > h2",
+        "xpath": "/body/main/section/h2"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-007",
+      "order": 7,
+      "kind": "heading",
+      "text": "Как устроен универсальный парсер",
+      "group": "Основное",
+      "heading_level": 3,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body > main > section.user-posts > article.post-card > a > h3",
+        "xpath": "/body/main/section/article[1]/a/h3"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-008",
+      "order": 8,
+      "kind": "paragraph",
+      "text": "Разбираем конвейер очистки HTML и извлечения блоков.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body > main > section.user-posts > article.post-card > p",
+        "xpath": "/body/main/section/article[1]/p"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-009",
+      "order": 9,
+      "kind": "heading",
+      "text": "Python и lxml на практике",
+      "group": "Основное",
+      "heading_level": 3,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body > main > section.user-posts > article.post-card > a > h3",
+        "xpath": "/body/main/section/article[2]/a/h3"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-010",
+      "order": 10,
+      "kind": "paragraph",
+      "text": "Практические приёмы разбора неоднородной вёрстки.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body > main > section.user-posts > article.post-card > p",
+        "xpath": "/body/main/section/article[2]/p"
+      },
+      "confidence": 0.9
+    }
+  ],
+  "prices": [],
+  "contacts": [],
+  "structured_data": [
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "mainEntity": {
+        "@type": "Person",
+        "name": "Иван Петров",
+        "description": "Backend-разработчик, пишет про Python и парсинг сайтов."
+      }
+    }
+  ],
+  "stats": {
+    "nodes_total": 36,
+    "boilerplate_removed": 3,
+    "blocks_extracted": 10,
+    "blocks_deduped": 0,
+    "blocks_final": 10
+  },
+  "warnings": []
+}

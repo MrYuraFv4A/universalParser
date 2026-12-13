@@ -1,0 +1,97 @@
+tags:
+  - nav
+  - footer
+  - aside
+
+class_tokens:
+  - menu
+  - submenu
+  - megamenu
+  - navbar
+  - navigation
+  - nav
+  - breadcrumb
+  - breadcrumbs
+  - sidebar
+  - side-bar
+  - footer
+  - header
+  - topbar
+  - toolbar
+  - cookie
+  - cookies
+  - consent
+  - gdpr
+  - banner
+  - promo
+  - promotion
+  - advertising
+  - advertisement
+  - adslot
+  - ads
+  - social
+  - share
+  - sharing
+  - pagination
+  - pager
+  - paging
+  - subscribe
+  - subscription
+  - modal
+  - popup
+  - popover
+  - search-form
+  - searchbar
+  - language-switcher
+  - lang-switcher
+  - tabs-nav
+  - skip-link
+  - scroll-top
+  - to-top
+
+text_patterns:
+  - меню
+  - навигация
+  - хлебные крошки
+  - все права защищены
+  - политика конфиденциальности
+  - мы используем cookie
+  - используя сайт
+  - подпишитесь на рассылку
+  - поделиться
+  - наверх
+  - версия для слабовидящих
+
+control_phrases:
+  - купить
+  - в корзину
+  - заказать
+  - оформить заказ
+  - войти
+  - регистрация
+  - отправить
+  - подписаться
+  - читать далее
+  - читать полностью
+  - показать ещё
+  - показать еще
+  - подробнее
+  - наверх
+  - назад
+  - вперёд
+  - вперед
+  - закрыть
+  - принять
+  - согласен
+  - сравнить
+  - в избранное
+  - стать участником
+  - поддержать
+  - пожертвовать
+  - заказать звонок
+  - оставить заявку
+  - записаться
+  - не нашли что искали
+  - не нашли
+  - попробуйте
+  - раздел помощи

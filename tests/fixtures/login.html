@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Вход в личный кабинет — Example Shop</title>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Example Shop">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="/">Example Shop</a>
+    <nav><ul class="menu"><li><a href="/">Главная</a></li><li><a href="/catalog">Каталог</a></li><li><a href="/register">Регистрация</a></li></ul></nav>
+  </header>
+  <main>
+    <h1>Вход в личный кабинет</h1>
+    <form class="login-form" action="/login" method="post">
+      <label for="email">Email</label>
+      <input id="email" type="email" name="email" placeholder="you@example.com">
+      <label for="password">Пароль</label>
+      <input id="password" type="password" name="password">
+      <button type="submit">Войти</button>
+    </form>
+    <p>Забыли пароль? <a href="/reset">Восстановить доступ</a></p>
+    <p>Нет аккаунта? <a href="/register">Зарегистрироваться</a></p>
+  </main>
+  <footer class="site-footer"><p>© 2026 Example Shop</p></footer>
+</body>
+</html>

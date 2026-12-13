@@ -1,0 +1,69 @@
+================================================================================
+ОТЧЁТ О СТРАНИЦЕ
+================================================================================
+Раздел:            Карточка товара
+Тип раздела (код): product
+Уверенность:       0.59
+Адрес:             https://books.toscrape.com/catalogue/a-light-in-the-
+                   attic_1000/index.html
+Заголовок (title): A Light in the Attic | Books to Scrape - Sandbox
+Описание:          It's hard to imagine a world without A Light in the Attic. This
+                   now-classic collection of poetry and drawings from Shel
+                   Silverstein celebrates its 20th anniversary with this special
+                   edition. Silverstein's humorous and creative verse can amuse the
+                   dowdiest of readers. Lemon-faced adults and fidgety kids sit
+                   still and read these rhythmic words and laugh and smile and love
+                   th It's hard to imagine a world without A Light in the Attic.
+                   This now-classic collection of poetry and drawings from Shel
+                   Silverstein celebrates its 20th anniversary with this special
+                   edition. Silverstein's humorous and…
+Сайт:              books.toscrape.com
+Язык страницы:     en-us
+Загружено:         2026-12-05 19:43:05 UTC
+HTTP:              200 · text/html · 9.1 КБ · 134 мс · http
+================================================================================
+
+ОСНОВНОЕ
+--------------------------------------------------------------------------------
+A Light in the Attic
+
+Warning! This is a demo website for web scraping purposes. Prices and ratings here
+were randomly assigned and have no real meaning.
+
+Product Description
+
+It's hard to imagine a world without A Light in the Attic. This now-classic
+collection of poetry and drawings from Shel Silverstein celebrates its 20th
+anniversary with this special edition. Silverstein's humorous and creative verse can
+amuse the dowdiest of readers. Lemon-faced adults and fidgety kids sit still and
+read these rhythmic words and laugh and smile and love th It's hard to imagine a
+world without A Light in the Attic. This now-classic collection of poetry and
+drawings from Shel Silverstein celebrates its 20th anniversary with this special
+edition. Silverstein's humorous and creative verse can amuse the dowdiest of
+readers. Lemon-faced adults and fidgety kids sit still and read these rhythmic words
+and laugh and smile and love that Silverstein. Need proof of his genius?
+RockabyeRockabye baby, in the treetopDon't you know a treetopIs no safe place to
+rock?And who put you up there,And your cradle, too?Baby, I think someone down
+here'sGot it in for you. Shel, you never sounded so good....more
+
+Product Information
+
+ЦЕНА И ОПЛАТА
+--------------------------------------------------------------------------------
+Цена:              £51.77
+Наличие:           In stock (22 available)
+
+ХАРАКТЕРИСТИКИ
+--------------------------------------------------------------------------------
+UPC:               a897fe39b1053632
+Product Type:      Books
+Price (excl. tax): £51.77
+Price (incl. tax): £51.77
+Tax:               £0.00
+Availability:      In stock (22 available)
+Number of reviews: 0
+
+================================================================================
+Всего блоков: 8 · Отброшено узлов (шум и служебные элементы): 11 · Дубликатов: 0
+Отчёт создан universal-parser 0.1.0 · схема 1.0
+================================================================================

@@ -1,0 +1,286 @@
+{
+  "schema_version": "1.0",
+  "report_id": "rp_20261205_fa658b62",
+  "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+  "fetched_at": "2026-12-05T19:43:05.844522Z",
+  "fetch": {
+    "requested_url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+    "final_url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+    "status": 200,
+    "content_type": "text/html",
+    "size_bytes": 9279,
+    "elapsed_ms": 134,
+    "renderer": "http"
+  },
+  "classification": {
+    "section": "Карточка товара",
+    "type": "product",
+    "confidence": 0.59,
+    "evidence": [
+      {
+        "page_type": "article",
+        "signal": "dom:article",
+        "weight": 0.45,
+        "detail": "article markup or long article body"
+      },
+      {
+        "page_type": "product",
+        "signal": "dom:price+stock",
+        "weight": 0.45,
+        "detail": "visible price with stock/cart action"
+      },
+      {
+        "page_type": "product",
+        "signal": "dom:product-container",
+        "weight": 0.25,
+        "detail": "product detail container"
+      }
+    ]
+  },
+  "meta": {
+    "title": "A Light in the Attic | Books to Scrape - Sandbox",
+    "description": "It's hard to imagine a world without A Light in the Attic. This now-classic collection of poetry and drawings from Shel Silverstein celebrates its 20th anniversary with this special edition. Silverstein's humorous and creative verse can amuse the dowdiest of readers. Lemon-faced adults and fidgety kids sit still and read these rhythmic words and laugh and smile and love th It's hard to imagine a world without A Light in the Attic. This now-classic collection of poetry and drawings from Shel Silverstein celebrates its 20th anniversary with this special edition. Silverstein's humorous and creative verse can amuse the dowdiest of readers. Lemon-faced adults and fidgety kids sit still and read these rhythmic words and laugh and smile and love that Silverstein. Need proof of his genius? RockabyeRockabye baby, in the treetopDon't you know a treetopIs no safe place to rock?And who put you up there,And your cradle, too?Baby, I think someone down here'sGot it in for you. Shel, you never sounded so good....more",
+    "canonical": null,
+    "lang": "en-us",
+    "site_name": "books.toscrape.com",
+    "h1": "A Light in the Attic",
+    "og": {},
+    "jsonld_types": []
+  },
+  "blocks": [
+    {
+      "id": "b-001",
+      "order": 1,
+      "kind": "heading",
+      "text": "A Light in the Attic",
+      "group": "Основное",
+      "heading_level": 1,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "article.product_page > div.row > div.col-sm-6.product_main > h1",
+        "xpath": "/article/div[1]/div[2]/h1"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-002",
+      "order": 2,
+      "kind": "paragraph",
+      "text": "Warning! This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "article.product_page > div.row > div.col-sm-6.product_main > div.alert.alert-warning",
+        "xpath": "/article/div[1]/div[2]/div"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-003",
+      "order": 3,
+      "kind": "heading",
+      "text": "Product Description",
+      "group": "Основное",
+      "heading_level": 2,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "div#product_description > h2",
+        "xpath": "/article/div[2]/h2"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-004",
+      "order": 4,
+      "kind": "paragraph",
+      "text": "It's hard to imagine a world without A Light in the Attic. This now-classic collection of poetry and drawings from Shel Silverstein celebrates its 20th anniversary with this special edition. Silverstein's humorous and creative verse can amuse the dowdiest of readers. Lemon-faced adults and fidgety kids sit still and read these rhythmic words and laugh and smile and love th It's hard to imagine a world without A Light in the Attic. This now-classic collection of poetry and drawings from Shel Silverstein celebrates its 20th anniversary with this special edition. Silverstein's humorous and creative verse can amuse the dowdiest of readers. Lemon-faced adults and fidgety kids sit still and read these rhythmic words and laugh and smile and love that Silverstein. Need proof of his genius? RockabyeRockabye baby, in the treetopDon't you know a treetopIs no safe place to rock?And who put you up there,And your cradle, too?Baby, I think someone down here'sGot it in for you. Shel, you never sounded so good....more",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "article.product_page > p",
+        "xpath": "/article/p"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-005",
+      "order": 5,
+      "kind": "heading",
+      "text": "Product Information",
+      "group": "Основное",
+      "heading_level": 2,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "article.product_page > div.sub-header > h2",
+        "xpath": "/article/div[3]/h2"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-006",
+      "order": 6,
+      "kind": "price",
+      "text": "£51.77",
+      "group": "Цена и оплата",
+      "heading_level": null,
+      "payload": {
+        "amount": "51.77",
+        "currency": "GBP",
+        "price_role": "current",
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "regex",
+        "selector": "article.product_page > div.row > div.col-sm-6.product_main > p.price_color",
+        "xpath": "/article/div[1]/div[2]/p[1]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-007",
+      "order": 7,
+      "kind": "key_value",
+      "text": "In stock (22 available)",
+      "group": "Цена и оплата",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": "Наличие",
+        "value": "In stock (22 available)",
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "article.product_page > div.row > div.col-sm-6.product_main > p.instock.availability",
+        "xpath": "/article/div[1]/div[2]/p[2]"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "b-008",
+      "order": 8,
+      "kind": "table",
+      "text": "UPC | a897fe39b1053632",
+      "group": "Характеристики",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": [
+          [
+            "UPC",
+            "a897fe39b1053632"
+          ],
+          [
+            "Product Type",
+            "Books"
+          ],
+          [
+            "Price (excl. tax)",
+            "£51.77"
+          ],
+          [
+            "Price (incl. tax)",
+            "£51.77"
+          ],
+          [
+            "Tax",
+            "£0.00"
+          ],
+          [
+            "Availability",
+            "In stock (22 available)"
+          ],
+          [
+            "Number of reviews",
+            "0"
+          ]
+        ],
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "article.product_page > table.table.table-striped",
+        "xpath": "/article/table"
+      },
+      "confidence": 0.9
+    }
+  ],
+  "prices": [
+    {
+      "block_id": "b-006",
+      "amount": "51.77",
+      "currency": "GBP",
+      "raw": "£51.77",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.9
+    }
+  ],
+  "contacts": [],
+  "structured_data": [],
+  "stats": {
+    "nodes_total": 92,
+    "boilerplate_removed": 11,
+    "blocks_extracted": 8,
+    "blocks_deduped": 0,
+    "blocks_final": 8
+  },
+  "warnings": []
+}

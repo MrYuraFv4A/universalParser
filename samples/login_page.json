@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "report_id": "rp_20261205_5417df43",
+  "url": "https://example.com/login",
+  "fetched_at": "2026-12-05T19:43:03.463272Z",
+  "fetch": {
+    "requested_url": "https://example.com/login",
+    "final_url": "https://example.com/login",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "size_bytes": 1221,
+    "elapsed_ms": 0,
+    "renderer": "cache"
+  },
+  "classification": {
+    "section": "Вход / авторизация",
+    "type": "login",
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "page_type": "login",
+        "signal": "dom:password",
+        "weight": 0.75,
+        "detail": "password input is present"
+      },
+      {
+        "page_type": "login",
+        "signal": "h1:login",
+        "weight": 0.5,
+        "detail": "heading matches login"
+      },
+      {
+        "page_type": "login",
+        "signal": "url:/login/?$",
+        "weight": 0.45,
+        "detail": "URL matches /login/?$"
+      }
+    ]
+  },
+  "meta": {
+    "title": "Вход в личный кабинет — Example Shop",
+    "description": null,
+    "canonical": null,
+    "lang": "ru",
+    "site_name": "Example Shop",
+    "h1": "Вход в личный кабинет",
+    "og": {
+      "og:type": "website",
+      "og:site_name": "Example Shop"
+    },
+    "jsonld_types": []
+  },
+  "blocks": [
+    {
+      "id": "b-001",
+      "order": 1,
+      "kind": "heading",
+      "text": "Вход в личный кабинет",
+      "group": "Основное",
+      "heading_level": 1,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body > main > h1",
+        "xpath": "/body/main/h1"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-002",
+      "order": 2,
+      "kind": "paragraph",
+      "text": "Забыли пароль? Восстановить доступ",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body > main > p",
+        "xpath": "/body/main/p[1]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-003",
+      "order": 3,
+      "kind": "paragraph",
+      "text": "Нет аккаунта? Зарегистрироваться",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body > main > p",
+        "xpath": "/body/main/p[2]"
+      },
+      "confidence": 0.9
+    }
+  ],
+  "prices": [],
+  "contacts": [],
+  "structured_data": [],
+  "stats": {
+    "nodes_total": 31,
+    "boilerplate_removed": 5,
+    "blocks_extracted": 3,
+    "blocks_deduped": 0,
+    "blocks_final": 3
+  },
+  "warnings": []
+}

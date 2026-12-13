@@ -1,0 +1,45 @@
+[fetch]
+timeout_s = 15
+retries = 2
+max_bytes = 5000000
+respect_robots = true
+# Browser-like UA: a "UniversalParser/0.1" UA is an instant bot signal.
+user_agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+render = "auto"
+verify_tls = true
+
+# --- anti-bot / fingerprint ---
+browser_headers = true
+accept_language = "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7"
+# referer = "https://example.com/"
+# curl_cffi TLS/HTTP2 impersonation: chrome | firefox | safari | chrome131 ...
+# Requires: pip install curl-cffi
+impersonate = "chrome"
+stealth = true
+headless = true
+locale = "ru-RU"
+timezone = "Europe/Moscow"
+# browser_profile_dir = ".browser-profile"
+challenge_wait_s = 12
+
+[extract]
+min_block_chars = 20
+max_blocks = 2000
+include_controls = false
+dedupe = true
+dedupe_similarity = 0.9
+
+[boilerplate]
+noise_threshold = 0.75
+protect_main = true
+min_blocks_before_fallback = 3
+max_text_for_class_removal = 1200
+
+[classify]
+min_confidence = 0.35
+
+[output]
+lang = "ru"
+txt_width = 84
+json = true
+debug_removed = false

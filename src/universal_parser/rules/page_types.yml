@@ -1,0 +1,150 @@
+labels:
+  home: Главная страница
+  category: Каталог / список
+  product: Карточка товара
+  article: Статья / новость
+  profile: Страница пользователя
+  contacts: Контакты
+  about: О компании
+  cart: Корзина
+  checkout: Оформление заказа
+  login: Вход / авторизация
+  search: Результаты поиска
+  error: Страница ошибки
+  other: Другая страница
+
+jsonld_types:
+  product:
+    - Product
+    - IndividualProduct
+    - ProductModel
+  article:
+    - Article
+    - NewsArticle
+    - BlogPosting
+    - TechArticle
+    - Report
+  profile:
+    - ProfilePage
+    - Person
+  category:
+    - CollectionPage
+    - ItemList
+  contacts:
+    - ContactPage
+  about:
+    - AboutPage
+  cart:
+    - CartPage
+  checkout:
+    - CheckoutPage
+  search:
+    - SearchResultsPage
+  home:
+    - WebSite
+
+url_patterns:
+  home:
+    - '^/$'
+    - '^/index\.(html?|php)$'
+    - '^/home/?$'
+  product:
+    - '/product/'
+    - '/products/[^/]+/?$'
+    - '/item/'
+    - '/goods/'
+    - '/tovar/'
+    - '/p/[^/]+/?$'
+    - '/catalog/[^/]+/?$'
+  category:
+    - '/catalog/?$'
+    - '/catalog/[^/]+/?$'
+    - '/category/'
+    - '/collection/'
+    - '/shop/?$'
+    - '/products/?$'
+  article:
+    - '/blog/'
+    - '/news/'
+    - '/article/'
+    - '/post/'
+    - '/stat/'
+  profile:
+    - '/user/'
+    - '/users/'
+    - '/profile/'
+    - '/u/'
+    - '/@[^/]+/?$'
+  contacts:
+    - '/contacts?/?$'
+    - '/contact/'
+    - '/about/contacts'
+  about:
+    - '/about/?$'
+    - '/about/'
+    - '/o-nas/'
+    - '/company/'
+  cart:
+    - '/cart/?$'
+    - '/basket/?$'
+    - '/korzina/'
+  checkout:
+    - '/checkout/'
+    - '/order/?$'
+    - '/oformlenie/'
+  login:
+    - '/login/?$'
+    - '/signin/?$'
+    - '/auth/'
+    - '/enter/?$'
+  search:
+    - '/search/?$'
+    - '/find/?$'
+    - '/poisk/'
+
+heading_keywords:
+  contacts:
+    - контакт
+    - contacts
+    - contact us
+    - свяжитесь
+    - реквизиты
+  about:
+    - о компании
+    - о нас
+    - about us
+    - about
+  cart:
+    - корзина
+    - cart
+    - basket
+  login:
+    - вход
+    - авторизация
+    - login
+    - sign in
+    - войти
+  checkout:
+    - оформление заказа
+    - checkout
+    - оформление
+  search:
+    - результаты поиска
+    - search results
+    - найдено
+  profile:
+    - профиль
+    - личный кабинет
+    - profile
+    - my account
+  category:
+    - каталог
+    - категории
+    - catalog
+    - products
+  article:
+    - статья
+    - новость
+    - article
+    - news
+    - blog

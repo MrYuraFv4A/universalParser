@@ -1,0 +1,307 @@
+{
+  "schema_version": "1.0",
+  "report_id": "rp_20261205_09745560",
+  "url": "https://shop.example.com/catalog/laptops",
+  "fetched_at": "2026-12-05T19:43:03.417846Z",
+  "fetch": {
+    "requested_url": "https://shop.example.com/catalog/laptops",
+    "final_url": "https://shop.example.com/catalog/laptops",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "size_bytes": 1261,
+    "elapsed_ms": 0,
+    "renderer": "cache"
+  },
+  "classification": {
+    "section": "Каталог / список",
+    "type": "category",
+    "confidence": 0.67,
+    "evidence": [
+      {
+        "page_type": "category",
+        "signal": "url:/catalog/[^/]+/?$",
+        "weight": 0.45,
+        "detail": "URL matches /catalog/[^/]+/?$"
+      },
+      {
+        "page_type": "product",
+        "signal": "url:/catalog/[^/]+/?$",
+        "weight": 0.45,
+        "detail": "URL matches /catalog/[^/]+/?$"
+      },
+      {
+        "page_type": "category",
+        "signal": "dom:cards",
+        "weight": 0.4,
+        "detail": "5 product-like cards"
+      }
+    ]
+  },
+  "meta": {
+    "title": "Ноутбуки — каталог Example Shop",
+    "description": null,
+    "canonical": null,
+    "lang": "ru",
+    "site_name": "shop.example.com",
+    "h1": "Ноутбуки",
+    "og": {},
+    "jsonld_types": []
+  },
+  "blocks": [
+    {
+      "id": "b-001",
+      "order": 1,
+      "kind": "heading",
+      "text": "Ноутбуки",
+      "group": "Основное",
+      "heading_level": 1,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body > main > h1",
+        "xpath": "/body/main/h1"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-002",
+      "order": 2,
+      "kind": "heading",
+      "text": "Ноутбук Acme X1",
+      "group": "Основное",
+      "heading_level": 3,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body > main > div.product-grid > div.product-card > a > h3",
+        "xpath": "/body/main/div/div[1]/a/h3"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-003",
+      "order": 3,
+      "kind": "price",
+      "text": "74 990 ₽",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": "74990",
+        "currency": "RUB",
+        "price_role": "current",
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "regex",
+        "selector": "body > main > div.product-grid > div.product-card > a > span.price",
+        "xpath": "/body/main/div/div[1]/a/span"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-004",
+      "order": 4,
+      "kind": "heading",
+      "text": "Ноутбук Acme X2",
+      "group": "Основное",
+      "heading_level": 3,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body > main > div.product-grid > div.product-card > a > h3",
+        "xpath": "/body/main/div/div[2]/a/h3"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-005",
+      "order": 5,
+      "kind": "price",
+      "text": "94 990 ₽",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": "94990",
+        "currency": "RUB",
+        "price_role": "current",
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "regex",
+        "selector": "body > main > div.product-grid > div.product-card > a > span.price",
+        "xpath": "/body/main/div/div[2]/a/span"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-006",
+      "order": 6,
+      "kind": "heading",
+      "text": "Ноутбук Bravo 14",
+      "group": "Основное",
+      "heading_level": 3,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body > main > div.product-grid > div.product-card > a > h3",
+        "xpath": "/body/main/div/div[3]/a/h3"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-007",
+      "order": 7,
+      "kind": "price",
+      "text": "54 990 ₽",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": "54990",
+        "currency": "RUB",
+        "price_role": "current",
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "regex",
+        "selector": "body > main > div.product-grid > div.product-card > a > span.price",
+        "xpath": "/body/main/div/div[3]/a/span"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-008",
+      "order": 8,
+      "kind": "heading",
+      "text": "Ноутбук Bravo 16",
+      "group": "Основное",
+      "heading_level": 3,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body > main > div.product-grid > div.product-card > a > h3",
+        "xpath": "/body/main/div/div[4]/a/h3"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-009",
+      "order": 9,
+      "kind": "price",
+      "text": "69 990 ₽",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": "69990",
+        "currency": "RUB",
+        "price_role": "current",
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "regex",
+        "selector": "body > main > div.product-grid > div.product-card > a > span.price",
+        "xpath": "/body/main/div/div[4]/a/span"
+      },
+      "confidence": 0.9
+    }
+  ],
+  "prices": [
+    {
+      "block_id": "b-003",
+      "amount": "74990",
+      "currency": "RUB",
+      "raw": "74 990 ₽",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.9
+    },
+    {
+      "block_id": "b-005",
+      "amount": "94990",
+      "currency": "RUB",
+      "raw": "94 990 ₽",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.9
+    },
+    {
+      "block_id": "b-007",
+      "amount": "54990",
+      "currency": "RUB",
+      "raw": "54 990 ₽",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.9
+    },
+    {
+      "block_id": "b-009",
+      "amount": "69990",
+      "currency": "RUB",
+      "raw": "69 990 ₽",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.9
+    }
+  ],
+  "contacts": [],
+  "structured_data": [],
+  "stats": {
+    "nodes_total": 39,
+    "boilerplate_removed": 2,
+    "blocks_extracted": 9,
+    "blocks_deduped": 0,
+    "blocks_final": 9
+  },
+  "warnings": []
+}

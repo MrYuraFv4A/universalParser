@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.0",
+  "report_id": "rp_20261205_c92d3715",
+  "url": "https://shop.example.com/",
+  "fetched_at": "2026-12-05T19:43:03.477341Z",
+  "fetch": {
+    "requested_url": "https://shop.example.com/",
+    "final_url": "https://shop.example.com/",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "size_bytes": 1439,
+    "elapsed_ms": 0,
+    "renderer": "cache"
+  },
+  "classification": {
+    "section": "Главная страница",
+    "type": "home",
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "page_type": "home",
+        "signal": "jsonld:website",
+        "weight": 0.55,
+        "detail": "WebSite on the home page"
+      },
+      {
+        "page_type": "home",
+        "signal": "url:^/$",
+        "weight": 0.55,
+        "detail": "URL matches ^/$"
+      },
+      {
+        "page_type": "home",
+        "signal": "url:home",
+        "weight": 0.55,
+        "detail": "URL points to the site root"
+      },
+      {
+        "page_type": "home",
+        "signal": "og:type=website",
+        "weight": 0.5,
+        "detail": "OpenGraph page type"
+      }
+    ]
+  },
+  "meta": {
+    "title": "Example Shop — главная",
+    "description": null,
+    "canonical": null,
+    "lang": "ru",
+    "site_name": "shop.example.com",
+    "h1": "Техника для работы и учёбы",
+    "og": {
+      "og:type": "website"
+    },
+    "jsonld_types": [
+      "WebSite"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "b-001",
+      "order": 1,
+      "kind": "heading",
+      "text": "Техника для работы и учёбы",
+      "group": "Основное",
+      "heading_level": 1,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > section.hero > h1",
+        "xpath": "/main/section[1]/h1"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-002",
+      "order": 2,
+      "kind": "paragraph",
+      "text": "Ноутбуки, мониторы и аксессуары с доставкой завтра. Гарантия 24 месяца и оплата при получении.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > section.hero > p",
+        "xpath": "/main/section[1]/p"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-003",
+      "order": 3,
+      "kind": "heading",
+      "text": "Почему мы",
+      "group": "Основное",
+      "heading_level": 2,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > section.advantages > h2",
+        "xpath": "/main/section[2]/h2"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-004",
+      "order": 4,
+      "kind": "list_item",
+      "text": "Бесплатная доставка по Москве",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > section.advantages > ul > li",
+        "xpath": "/main/section[2]/ul/li[1]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-005",
+      "order": 5,
+      "kind": "list_item",
+      "text": "Оплата картой или при получении",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > section.advantages > ul > li",
+        "xpath": "/main/section[2]/ul/li[2]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-006",
+      "order": 6,
+      "kind": "list_item",
+      "text": "Возврат в течение 14 дней",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "main > section.advantages > ul > li",
+        "xpath": "/main/section[2]/ul/li[3]"
+      },
+      "confidence": 0.9
+    }
+  ],
+  "prices": [],
+  "contacts": [],
+  "structured_data": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Example Shop",
+      "url": "https://shop.example.com/"
+    }
+  ],
+  "stats": {
+    "nodes_total": 30,
+    "boilerplate_removed": 1,
+    "blocks_extracted": 6,
+    "blocks_deduped": 0,
+    "blocks_final": 6
+  },
+  "warnings": []
+}

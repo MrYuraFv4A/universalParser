@@ -1,0 +1,756 @@
+{
+  "schema_version": "1.0",
+  "report_id": "rp_20261205_b6b6d4f3",
+  "url": "https://books.toscrape.com/catalogue/category/books/mystery_3/index.html",
+  "fetched_at": "2026-12-05T19:43:09.120094Z",
+  "fetch": {
+    "requested_url": "https://books.toscrape.com/catalogue/category/books/mystery_3/index.html",
+    "final_url": "https://books.toscrape.com/catalogue/category/books/mystery_3/index.html",
+    "status": 200,
+    "content_type": "text/html",
+    "size_bytes": 50388,
+    "elapsed_ms": 3213,
+    "renderer": "http"
+  },
+  "classification": {
+    "section": "Каталог / список",
+    "type": "category",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "page_type": "article",
+        "signal": "dom:article",
+        "weight": 0.45,
+        "detail": "article markup or long article body"
+      },
+      {
+        "page_type": "category",
+        "signal": "url:/category/",
+        "weight": 0.45,
+        "detail": "URL matches /category/"
+      },
+      {
+        "page_type": "category",
+        "signal": "dom:cards",
+        "weight": 0.4,
+        "detail": "20 product-like cards"
+      },
+      {
+        "page_type": "category",
+        "signal": "dom:repeated",
+        "weight": 0.4,
+        "detail": "20 repeated items (article.product_pod)"
+      }
+    ]
+  },
+  "meta": {
+    "title": "Mystery | Books to Scrape - Sandbox",
+    "description": null,
+    "canonical": null,
+    "lang": "en-us",
+    "site_name": "books.toscrape.com",
+    "h1": "Mystery",
+    "og": {},
+    "jsonld_types": []
+  },
+  "blocks": [
+    {
+      "id": "b-001",
+      "order": 1,
+      "kind": "heading",
+      "text": "Mystery",
+      "group": "Основное",
+      "heading_level": 1,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body#default > div.container-fluid.page > div.page_inner > div.row > div.col-sm-8.col-md-9 > div.page-header.action > h1",
+        "xpath": "/body/div/div/div/div/div/h1"
+      },
+      "confidence": 0.99
+    },
+    {
+      "id": "b-002",
+      "order": 2,
+      "kind": "paragraph",
+      "text": "Warning! This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning.",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body#default > div.container-fluid.page > div.page_inner > div.row > div.col-sm-8.col-md-9 > section > div.alert.alert-warning",
+        "xpath": "/body/div/div/div/div/section/div[1]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-003",
+      "order": 3,
+      "kind": "list_item",
+      "text": "Sharp Objects £47.82 In stock",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body#default > div.container-fluid.page > div.page_inner > div.row > div.col-sm-8.col-md-9 > section > div > ol.row > li.col-xs-6.col-sm-4",
+        "xpath": "/body/div/div/div/div/section/div[2]/ol/li[1]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-004",
+      "order": 4,
+      "kind": "list_item",
+      "text": "In a Dark, Dark... £19.63 In stock",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body#default > div.container-fluid.page > div.page_inner > div.row > div.col-sm-8.col-md-9 > section > div > ol.row > li.col-xs-6.col-sm-4",
+        "xpath": "/body/div/div/div/div/section/div[2]/ol/li[2]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-005",
+      "order": 5,
+      "kind": "list_item",
+      "text": "The Past Never Ends £56.50 In stock",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body#default > div.container-fluid.page > div.page_inner > div.row > div.col-sm-8.col-md-9 > section > div > ol.row > li.col-xs-6.col-sm-4",
+        "xpath": "/body/div/div/div/div/section/div[2]/ol/li[3]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-006",
+      "order": 6,
+      "kind": "list_item",
+      "text": "A Murder in Time £16.64 In stock",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body#default > div.container-fluid.page > div.page_inner > div.row > div.col-sm-8.col-md-9 > section > div > ol.row > li.col-xs-6.col-sm-4",
+        "xpath": "/body/div/div/div/div/section/div[2]/ol/li[4]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-007",
+      "order": 7,
+      "kind": "list_item",
+      "text": "The Murder of Roger... £44.10 In stock",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body#default > div.container-fluid.page > div.page_inner > div.row > div.col-sm-8.col-md-9 > section > div > ol.row > li.col-xs-6.col-sm-4",
+        "xpath": "/body/div/div/div/div/section/div[2]/ol/li[5]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-008",
+      "order": 8,
+      "kind": "list_item",
+      "text": "The Last Mile (Amos... £54.21 In stock",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body#default > div.container-fluid.page > div.page_inner > div.row > div.col-sm-8.col-md-9 > section > div > ol.row > li.col-xs-6.col-sm-4",
+        "xpath": "/body/div/div/div/div/section/div[2]/ol/li[6]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-009",
+      "order": 9,
+      "kind": "list_item",
+      "text": "That Darkness (Gardiner and... £13.92 In stock",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body#default > div.container-fluid.page > div.page_inner > div.row > div.col-sm-8.col-md-9 > section > div > ol.row > li.col-xs-6.col-sm-4",
+        "xpath": "/body/div/div/div/div/section/div[2]/ol/li[7]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-010",
+      "order": 10,
+      "kind": "list_item",
+      "text": "Tastes Like Fear (DI... £10.69 In stock",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body#default > div.container-fluid.page > div.page_inner > div.row > div.col-sm-8.col-md-9 > section > div > ol.row > li.col-xs-6.col-sm-4",
+        "xpath": "/body/div/div/div/div/section/div[2]/ol/li[8]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-011",
+      "order": 11,
+      "kind": "list_item",
+      "text": "A Time of Torment... £48.35 In stock",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body#default > div.container-fluid.page > div.page_inner > div.row > div.col-sm-8.col-md-9 > section > div > ol.row > li.col-xs-6.col-sm-4",
+        "xpath": "/body/div/div/div/div/section/div[2]/ol/li[9]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-012",
+      "order": 12,
+      "kind": "list_item",
+      "text": "A Study in Scarlet... £16.73 In stock",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body#default > div.container-fluid.page > div.page_inner > div.row > div.col-sm-8.col-md-9 > section > div > ol.row > li.col-xs-6.col-sm-4",
+        "xpath": "/body/div/div/div/div/section/div[2]/ol/li[10]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-013",
+      "order": 13,
+      "kind": "list_item",
+      "text": "Poisonous (Max Revere Novels... £26.80 In stock",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body#default > div.container-fluid.page > div.page_inner > div.row > div.col-sm-8.col-md-9 > section > div > ol.row > li.col-xs-6.col-sm-4",
+        "xpath": "/body/div/div/div/div/section/div[2]/ol/li[11]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-014",
+      "order": 14,
+      "kind": "list_item",
+      "text": "Murder at the 42nd... £54.36 In stock",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body#default > div.container-fluid.page > div.page_inner > div.row > div.col-sm-8.col-md-9 > section > div > ol.row > li.col-xs-6.col-sm-4",
+        "xpath": "/body/div/div/div/div/section/div[2]/ol/li[12]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-015",
+      "order": 15,
+      "kind": "list_item",
+      "text": "Most Wanted £35.28 In stock",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body#default > div.container-fluid.page > div.page_inner > div.row > div.col-sm-8.col-md-9 > section > div > ol.row > li.col-xs-6.col-sm-4",
+        "xpath": "/body/div/div/div/div/section/div[2]/ol/li[13]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-016",
+      "order": 16,
+      "kind": "list_item",
+      "text": "Hide Away (Eve Duncan... £11.84 In stock",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body#default > div.container-fluid.page > div.page_inner > div.row > div.col-sm-8.col-md-9 > section > div > ol.row > li.col-xs-6.col-sm-4",
+        "xpath": "/body/div/div/div/div/section/div[2]/ol/li[14]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-017",
+      "order": 17,
+      "kind": "list_item",
+      "text": "Boar Island (Anna Pigeon... £59.48 In stock",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body#default > div.container-fluid.page > div.page_inner > div.row > div.col-sm-8.col-md-9 > section > div > ol.row > li.col-xs-6.col-sm-4",
+        "xpath": "/body/div/div/div/div/section/div[2]/ol/li[15]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-018",
+      "order": 18,
+      "kind": "list_item",
+      "text": "The Widow £27.26 In stock",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body#default > div.container-fluid.page > div.page_inner > div.row > div.col-sm-8.col-md-9 > section > div > ol.row > li.col-xs-6.col-sm-4",
+        "xpath": "/body/div/div/div/div/section/div[2]/ol/li[16]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-019",
+      "order": 19,
+      "kind": "list_item",
+      "text": "Playing with Fire £13.71 In stock",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body#default > div.container-fluid.page > div.page_inner > div.row > div.col-sm-8.col-md-9 > section > div > ol.row > li.col-xs-6.col-sm-4",
+        "xpath": "/body/div/div/div/div/section/div[2]/ol/li[17]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-020",
+      "order": 20,
+      "kind": "list_item",
+      "text": "What Happened on Beale... £25.37 In stock",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body#default > div.container-fluid.page > div.page_inner > div.row > div.col-sm-8.col-md-9 > section > div > ol.row > li.col-xs-6.col-sm-4",
+        "xpath": "/body/div/div/div/div/section/div[2]/ol/li[18]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-021",
+      "order": 21,
+      "kind": "list_item",
+      "text": "The Bachelor Girl's Guide... £52.30 In stock",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body#default > div.container-fluid.page > div.page_inner > div.row > div.col-sm-8.col-md-9 > section > div > ol.row > li.col-xs-6.col-sm-4",
+        "xpath": "/body/div/div/div/div/section/div[2]/ol/li[19]"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "b-022",
+      "order": 22,
+      "kind": "list_item",
+      "text": "Delivering the Truth (Quaker... £20.89 In stock",
+      "group": "Основное",
+      "heading_level": null,
+      "payload": {
+        "amount": null,
+        "currency": null,
+        "price_role": null,
+        "key": null,
+        "value": null,
+        "table_rows": null,
+        "contact_type": null
+      },
+      "source": {
+        "method": "semantic",
+        "selector": "body#default > div.container-fluid.page > div.page_inner > div.row > div.col-sm-8.col-md-9 > section > div > ol.row > li.col-xs-6.col-sm-4",
+        "xpath": "/body/div/div/div/div/section/div[2]/ol/li[20]"
+      },
+      "confidence": 0.9
+    }
+  ],
+  "prices": [
+    {
+      "block_id": "b-003",
+      "amount": "47.82",
+      "currency": "GBP",
+      "raw": "£47.82",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.7
+    },
+    {
+      "block_id": "b-004",
+      "amount": "19.63",
+      "currency": "GBP",
+      "raw": "£19.63",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.7
+    },
+    {
+      "block_id": "b-005",
+      "amount": "56.50",
+      "currency": "GBP",
+      "raw": "£56.50",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.7
+    },
+    {
+      "block_id": "b-006",
+      "amount": "16.64",
+      "currency": "GBP",
+      "raw": "£16.64",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.7
+    },
+    {
+      "block_id": "b-007",
+      "amount": "44.10",
+      "currency": "GBP",
+      "raw": "£44.10",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.7
+    },
+    {
+      "block_id": "b-008",
+      "amount": "54.21",
+      "currency": "GBP",
+      "raw": "£54.21",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.7
+    },
+    {
+      "block_id": "b-009",
+      "amount": "13.92",
+      "currency": "GBP",
+      "raw": "£13.92",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.7
+    },
+    {
+      "block_id": "b-010",
+      "amount": "10.69",
+      "currency": "GBP",
+      "raw": "£10.69",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.7
+    },
+    {
+      "block_id": "b-011",
+      "amount": "48.35",
+      "currency": "GBP",
+      "raw": "£48.35",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.7
+    },
+    {
+      "block_id": "b-012",
+      "amount": "16.73",
+      "currency": "GBP",
+      "raw": "£16.73",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.7
+    },
+    {
+      "block_id": "b-013",
+      "amount": "26.80",
+      "currency": "GBP",
+      "raw": "£26.80",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.7
+    },
+    {
+      "block_id": "b-014",
+      "amount": "54.36",
+      "currency": "GBP",
+      "raw": "£54.36",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.7
+    },
+    {
+      "block_id": "b-015",
+      "amount": "35.28",
+      "currency": "GBP",
+      "raw": "£35.28",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.7
+    },
+    {
+      "block_id": "b-016",
+      "amount": "11.84",
+      "currency": "GBP",
+      "raw": "£11.84",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.7
+    },
+    {
+      "block_id": "b-017",
+      "amount": "59.48",
+      "currency": "GBP",
+      "raw": "£59.48",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.7
+    },
+    {
+      "block_id": "b-018",
+      "amount": "27.26",
+      "currency": "GBP",
+      "raw": "£27.26",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.7
+    },
+    {
+      "block_id": "b-019",
+      "amount": "13.71",
+      "currency": "GBP",
+      "raw": "£13.71",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.7
+    },
+    {
+      "block_id": "b-020",
+      "amount": "25.37",
+      "currency": "GBP",
+      "raw": "£25.37",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.7
+    },
+    {
+      "block_id": "b-021",
+      "amount": "52.30",
+      "currency": "GBP",
+      "raw": "£52.30",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.7
+    },
+    {
+      "block_id": "b-022",
+      "amount": "20.89",
+      "currency": "GBP",
+      "raw": "£20.89",
+      "kind": "current",
+      "label": "Цена",
+      "confidence": 0.7
+    }
+  ],
+  "contacts": [],
+  "structured_data": [],
+  "stats": {
+    "nodes_total": 544,
+    "boilerplate_removed": 53,
+    "blocks_extracted": 22,
+    "blocks_deduped": 0,
+    "blocks_final": 22
+  },
+  "warnings": []
+}

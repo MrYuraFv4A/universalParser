@@ -1,0 +1,93 @@
+tags:
+  - nav
+  - footer
+  - aside
+
+class_tokens:
+  - menu
+  - submenu
+  - megamenu
+  - navbar
+  - navigation
+  - nav
+  - breadcrumb
+  - breadcrumbs
+  - sidebar
+  - footer
+  - header
+  - topbar
+  - toolbar
+  - cookie
+  - cookies
+  - consent
+  - gdpr
+  - banner
+  - promo
+  - promotion
+  - advertising
+  - advertisement
+  - adslot
+  - ads
+  - social
+  - share
+  - sharing
+  - pagination
+  - pager
+  - paging
+  - subscribe
+  - subscription
+  - modal
+  - popup
+  - popover
+  - search-form
+  - searchbar
+  - language-switcher
+  - lang-switcher
+  - tabs-nav
+  - skip-link
+  - scroll-top
+  - to-top
+
+text_patterns:
+  - menu
+  - navigation
+  - breadcrumb
+  - all rights reserved
+  - privacy policy
+  - we use cookies
+  - by using this site
+  - subscribe to our newsletter
+  - share this
+  - back to top
+
+control_phrases:
+  - buy
+  - add to cart
+  - order
+  - checkout
+  - sign in
+  - log in
+  - register
+  - send
+  - subscribe
+  - read more
+  - show more
+  - learn more
+  - back
+  - next
+  - close
+  - accept
+  - agree
+  - compare
+  - add to favourites
+  - add to favorites
+  - become a member
+  - donate
+  - donate to the psf
+  - join the psf
+  - get started
+  - sign up
+  - log out
+  - search
+  - can't find what you're looking for
+  - try our
